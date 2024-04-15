@@ -4,6 +4,7 @@ import './App.css';
 import Background from './components/Background/Background';
 import Navbar from './components/Navbar/Navbar';
 import Hero from './components/Hero/Hero';
+import BasicExample from './components/Navbar/BasicExample';
 
 function App() {
   let heroData=[
@@ -23,7 +24,8 @@ function App() {
   return (
     <div className="App">
       <Background playstatus={playStatus} heroCount={heroCount}/>
-      <Navbar/>
+      {/* <Navbar/> */}
+      <BasicExample/>
 
       <Hero 
       setPlayStatus={setPlayStatus}
