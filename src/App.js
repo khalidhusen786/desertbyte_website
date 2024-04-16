@@ -5,6 +5,12 @@ import Background from './components/Background/Background';
 import Navbar from './components/Navbar/Navbar';
 import Hero from './components/Hero/Hero';
 import BasicExample from './components/Navbar/BasicExample';
+import Service from './components/Services/Service';
+import Contact from './components/Contact/Contact';
+import About from './components/About/About';
+import Footer from './components/Footer/Footer';
+import WebHome from './components/ServicesDetails/WebHome';
+import WebServices from './components/ServicesDetails/WebServices';
 
 function App() {
   let heroData=[
@@ -35,6 +41,12 @@ function App() {
       playStatus={playStatus}
       
       />
+      <Service/>
+      <About/>
+      <Contact/>
+      <Footer/>
+      <WebHome/>
+      <WebServices/>
       
     </div>
   );

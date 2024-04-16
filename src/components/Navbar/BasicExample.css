@@ -1,0 +1,43 @@
+
+.btn-green {
+    /* background-color: #53F8A8; */
+    /* background: linear-gradient(to right, green, white); */
+    background: #2cdd9b;
+    background: -webkit-linear-gradient(legacy-direction(to right), #2cdd9b 0%, #1dc8cc 100%);
+    background: -webkit-gradient(linear, left top, right top, from(#2cdd9b), to(#1dc8cc));
+    background: -webkit-linear-gradient(left, #2cdd9b 0%, #1dc8cc 100%);
+    background: -o-linear-gradient(left, #2cdd9b 0%, #1dc8cc 100%);
+    background: linear-gradient(to right, #2cdd9b 0%, #1dc8cc 100%);
+    color: white;
+    border-radius: 20px;
+    border: none;
+    padding: 8px 16px;
+    transition: background-color 0.3s, border-color 0.3s;
+  }
+  
+  .btn-green:hover {
+    background-color: transparent;
+    background: none;
+    border: 1px solid #53F8A8;
+  }
+  
+  .logo-img {
+    /* width: 100%;  */
+    max-width: 200px; /* Set maximum width for the logo */
+    height: auto; /* Maintain aspect ratio */
+  }
+  .navbar.navbar-brand2{
+    margin: 2rem 4rem;
+    border:1px solid red
+  }
+  
+  @media (max-width: 768px) {
+    .logo-img {
+      max-width: 150px; /* Decrease maximum width for smaller screens */
+    }
+    .navbar.navbar-brand2 {
+        margin: 0rem; /* Initially no margin */
+        border: 1px solid green;
+
+      }
+  }
