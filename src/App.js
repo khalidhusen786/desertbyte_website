@@ -11,6 +11,7 @@ import About from './components/About/About';
 import Footer from './components/Footer/Footer';
 import WebHome from './components/ServicesDetails/WebHome';
 import WebServices from './components/ServicesDetails/WebServices';
+import WebsiteNeed from './components/ServicesDetails/WebsiteNeed';
 
 function App() {
   let heroData=[
@@ -47,6 +48,7 @@ function App() {
       <Footer/>
       <WebHome/>
       <WebServices/>
+      <WebsiteNeed/>
       
     </div>
   );

@@ -20,16 +20,17 @@ function BasicExample() {
             alt="Company Logo"
           />
         </Navbar.Brand>
-        <Navbar.Toggle aria-controls="basic-navbar-nav" />
+        <Navbar.Toggle aria-controls="basic-navbar-nav"/>
         <Navbar.Collapse id="basic-navbar-nav" className="justify-content-center align-items-start" >
           <Nav className="d-flex align-items-center">
             <Nav.Link href="#home" className="text-white mx-4">Home</Nav.Link>
-            <NavDropdown title="Services" id="basic-nav-dropdown" className="text-white mx-4">
-              <NavDropdown.Item href="#action/3.1">Action</NavDropdown.Item>
-              <NavDropdown.Item href="#action/3.2">Another action</NavDropdown.Item>
-              <NavDropdown.Item href="#action/3.3">Something</NavDropdown.Item>
-              <NavDropdown.Divider />
-              <NavDropdown.Item href="#action/3.4">Separated link</NavDropdown.Item>
+            <NavDropdown title="Services" id="basic-nav-dropdown" className="custom-dropdown">
+              <NavDropdown.Item href="#action/3.1">Website Developemt</NavDropdown.Item>
+              <NavDropdown.Item href="#action/3.2">Mobile App Development</NavDropdown.Item>
+              <NavDropdown.Item href="#action/3.3">Digital Marketing</NavDropdown.Item>
+              <NavDropdown.Item href="#action/3.3">Branding & Designing</NavDropdown.Item>   
+              <NavDropdown.Item href="#action/3.3">Social Media Management</NavDropdown.Item> 
+              <NavDropdown.Item href="#action/3.3">Branding & Designing</NavDropdown.Item>
             </NavDropdown>
             <Nav.Link href="#link" className="text-white mx-4">About</Nav.Link>
             <Nav.Link href="#link" className="text-white mx-4">Contact</Nav.Link>

@@ -41,3 +41,7 @@
 
       }
   }
+
+  .custom-dropdown .dropdown-toggle {
+    color: white !important;
+  }

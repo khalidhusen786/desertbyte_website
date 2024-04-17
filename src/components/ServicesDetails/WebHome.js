@@ -19,7 +19,7 @@ function WebHome() {
                 <p className="text-white animate__animated animate__slideInLeft mb-4 pb-2">We’re a full-service web design company dedicated to develop customized and responsive web development solutions that are user-friendly, and reliable. The websites we design are highly engaging and ensure a good user experience.
 
 We at Desertbyte technology provide creative design solutions and services for clients across Qatar.</p>
-<button className="btn btn-green text-white mx-4">Get a Quote</button>
+<button className="btn btn-green text-white mx-0">Get a Quote</button>
 <button className="btn btn-green text-white mx-4">call us : +97412345678</button>
               </div>
               <div className="col-lg-6 text-center text-lg-end overflow-hidden">
