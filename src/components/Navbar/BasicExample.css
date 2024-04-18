@@ -1,3 +1,38 @@
+.navbar.navbar-transparent {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: transparent; /* Set your desired background color */
+  z-index: 1000; /* Ensure navbar stays above other content */
+
+}
+
+.navbar.navbar-transparent .container {
+  padding: 0; /* Remove default padding */
+}
+
+/* Adjust logo size for smaller screens */
+@media (max-width: 768px) {
+  .logo-img {
+      max-width: 150px;
+  }
+}
+
+
+
+/* Optional: Add transition effect for smoother appearance */
+.navbar.navbar-transparent {
+  transition: background-color 0.3s, box-shadow 0.3s;
+}
+
+/* Adjust margin for smaller screens */
+@media (max-width: 768px) {
+  .navbar.navbar-transparent {
+      margin: 0;
+  }
+}
+
 
 .btn-green {
     /* background-color: #53F8A8; */
@@ -28,7 +63,6 @@
   }
   .navbar.navbar-brand2{
     margin: 2rem 4rem;
-    border:1px solid red
   }
   
   @media (max-width: 768px) {
@@ -37,11 +71,11 @@
     }
     .navbar.navbar-brand2 {
         margin: 0rem; /* Initially no margin */
-        border: 1px solid green;
+        position: absolute;
 
       }
   }
 
   .custom-dropdown .dropdown-toggle {
-    color: white !important;
+    color: rgb(24, 24, 24) !important;
   }

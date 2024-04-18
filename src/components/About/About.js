@@ -1,21 +1,24 @@
 import React from 'react';
 import whychooseus from '../../assets/whychooseus_img.jpg'
 import visionaryteam from "../../assets/visionaryteam_img.jpg"
-import aboutImg1 from '../../assets/logo_victor.png'
 import about_img from '../../assets/about_img.jpg'
+import { Fade } from "react-awesome-reveal";
 
 const About = () => {
   return (
-    <section className="py-3 py-md-5 py-xl-8" style={{backgroundColor:"#F2E1C6"}}>
+    <section className="py-3 py-md-5 py-xl-8" id='about' style={{backgroundColor:"#eeeedd"}}>
       <div className="container">
         <div className="row gy-3 gy-md-4 gy-lg-0 align-items-lg-center">
           <div className="col-12 col-lg-6 col-xl-5">
-            <img className="img-fluid rounded" loading="lazy" src={about_img} alt="" />
+          <Fade direction="up" triggerOnce={true} duration={1500}> 
+           <img className="img-fluid rounded" loading="lazy" src={about_img} alt="" />
+           </Fade>
            
      
           </div>
           <div className="col-12 col-lg-6 col-xl-7">
             <div className="row justify-content-xl-center">
+            <Fade direction="up" triggerOnce={true} duration={1500}>
               <div className="col-12 col-xl-11">
                 <h2 className="h1 mb-3">Who Are We?</h2>
                 <p className="lead fs-4 text-secondary mb-3">We help people to build incredible brands and superior products. Our perspective is to furnish outstanding captivating services.</p>
@@ -33,7 +36,9 @@ const About = () => {
                         <p className="text-secondary mb-0">We are crafting a digital method that subsists life across all mediums.</p>
                       </div>
                     </div>
+                  
                   </div>
+                 
                   <div className="col-12 col-md-6">
                     <div className="d-flex">
                       <div className="me-4 text-primary">
@@ -49,13 +54,18 @@ const About = () => {
                   </div>
                 </div>
               </div>
+              </Fade>
             </div>
+           
           </div>
+         
         </div>
         <div className="container" style={{marginTop:"4rem"}}>
       <div className="row gy-3 gy-md-4 gy-lg-0">
         <div className="col-12 col-lg-6">
+        
           <div className="card bg-light p-3 m-0">
+          <Fade direction="up" triggerOnce={true} duration={1500}>
             <div className="row gy-3 gy-md-0 align-items-md-center">
               <div className="col-md-5">
                 <img src={whychooseus} className="img-fluid rounded-start" alt="..." />
@@ -67,10 +77,13 @@ const About = () => {
                 </div>
               </div>
             </div>
+            </Fade>
           </div>
+        
         </div>
         <div className="col-12 col-lg-6">
           <div className="card bg-light p-3 m-0">
+          <Fade direction="up" triggerOnce={true} duration={1500}>
             <div className="row gy-3 gy-md-0 align-items-md-center">
               <div className="col-md-5">
                 <img src={visionaryteam} className="img-fluid rounded-start" alt="..." />
@@ -82,6 +95,7 @@ const About = () => {
                 </div>
               </div>
             </div>
+            </Fade>
           </div>
         </div>
       </div>
