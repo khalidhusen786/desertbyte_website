@@ -13,7 +13,7 @@ import content_writing from '../../assets/social_media/content_writing.png'
 import photo_shoot from '../../assets/social_media/photo_shoot.png'
 import professional_design from '../../assets/social_media/professional_design.png'
 import performence_reporting from '../../assets/social_media/performence_reporting.png'
-import social_media_kpis from '../../assets/social_media/social_img.png'
+import social_media_kpis from '../../assets/social_media/social_media_kpis.png'
 import header_video from '../../assets/headerbackground.mp4'
 import web1 from "../../assets/web1.png";
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
