@@ -10,11 +10,11 @@ import weblanding from '../../assets/weblanding.png'
 import header_video from '../../assets/headerbackground.mp4'
 import web1 from "../../assets/web1.png";
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
-import { faWhatsapp } from '@fortawesome/free-brands-svg-icons';
-import { faPeopleGroup,faHandshake,faBriefcase } from '@fortawesome/free-solid-svg-icons';
-import {faGoogle } from '@fortawesome/free-brands-svg-icons';
+import { faWhatsapp,faGooglePlay} from '@fortawesome/free-brands-svg-icons';
+import { faThumbsUp,faUsers,faBarcode } from '@fortawesome/free-solid-svg-icons';
 import { Fade } from "react-awesome-reveal";
 import { TypeAnimation } from "react-type-animation";
+import { HashLink } from "react-router-hash-link";
 
 const AppServiceDetails=()=> {
   return (
@@ -35,7 +35,7 @@ const AppServiceDetails=()=> {
          <div className="col-lg-6 text-center text-lg-start">
          <Fade direction="down" triggerOnce={true} duration={1500}>
          <h4 className="display-3 text-dark animate__animated animate__slideInLeft header-heading">
-         <TypeAnimation sequence={["Brand New Websites",1000,'Website Redesign',1000,'E-Commerce Websites - CMS',1000 ,'Custom Websites',1000,'Website Maintenance',1000,'Landing Web Pages',1000]}
+         <TypeAnimation sequence={["Custom App Development",1000,'App UI/UX Design',1000,'Ecommerce App Development',1000 ,'Native App Development',1000,'App Maintenance & Support',1000]}
                 wrapper='span'
                 speed={50}
                 repeat={Infinity}
@@ -43,9 +43,7 @@ const AppServiceDetails=()=> {
          </h4>
          </Fade>
          <Fade direction="down" triggerOnce={true} duration={1500}>
-           <p className="text-white animate__animated animate__slideInLeft mb-4 pb-2" style={{textAlign:"justify"}}>We’re a full-service web design company dedicated to develop customized and responsive web development solutions that are user-friendly, and reliable. The websites we design are highly engaging and ensure a good user experience.
-
-We at Desertbyte technology provide creative design solutions and services for clients across Qatar.</p>
+           <p className="text-white animate__animated animate__slideInLeft mb-4 pb-2" style={{textAlign:"justify"}}>At Desertbyte, we specialize in crafting dynamic apps that redefine user experience. Let us turn your app dreams into digital reality and propel your business forward.</p>
 </Fade>
 
 <Fade direction="up" triggerOnce={true} duration={1500}>
@@ -82,7 +80,7 @@ We at Desertbyte technology provide creative design solutions and services for c
 <div className="bg-light py-5 service-5">
       <div className="container">
       <Fade direction="down" triggerOnce={true} duration={1500}>
-        <h2 className="text-center mb-4">Our Web Solutions</h2>
+        <h2 className="text-center mb-4">Our Mobile Apps Solutions</h2>
         </Fade>
     <div className="row justify-content-center">
       <div className="col-md-3 col-9 wrap-service5-box mb-4 " >
@@ -94,8 +92,8 @@ We at Desertbyte technology provide creative design solutions and services for c
           <div className="card-body">
           <Fade direction="up" triggerOnce={true} duration={1500}>
             <h6 className="font-weight-medium">
-              <a href="javascript:void(0)" className="linking">
-              Brand New Websites
+              <a href="javascript:void(0)" className="linking"> 
+              Custom App Development
               </a>
             </h6>
             </Fade>
@@ -113,7 +111,7 @@ We at Desertbyte technology provide creative design solutions and services for c
           <Fade direction="up" triggerOnce={true} duration={1500}>
             <h6 className="font-weight-medium">
               <a href="javascript:void(0)" className="linking">
-              Website Redesign
+               App UI/UX Design
 
               </a>
             </h6>
@@ -130,7 +128,7 @@ We at Desertbyte technology provide creative design solutions and services for c
           <Fade direction="up" triggerOnce={true} duration={1500}>
             <h6 className="font-weight-medium">
               <a href="javascript:void(0)" className="linking">
-              eCommerce Websites - CMS
+              Ecommerce App Development
               </a>
             </h6>
             </Fade>
@@ -146,7 +144,7 @@ We at Desertbyte technology provide creative design solutions and services for c
           <Fade direction="up" triggerOnce={true} duration={1500}>
             <h6 className="font-weight-medium">
               <a href="javascript:void(0)" className="linking">
-              Custom Websites
+              Native App Development
               </a>
             </h6>
             </Fade>
@@ -163,29 +161,14 @@ We at Desertbyte technology provide creative design solutions and services for c
           <Fade direction="up" triggerOnce={true} duration={1500}>
             <h6 className="font-weight-medium">
               <a href="javascript:void(0)" className="linking">
-              Website Maintenance
+              App Maintenance & Support
               </a>
             </h6>
             </Fade>
           </div>
         </div>
       </div>
-      <div className="col-md-3 col-9 wrap-service5-box mb-4">
-        <div className="card card-shadow border-0">
-        <Fade direction="up" triggerOnce={true} duration={1500}>
-          <img src={weblanding} className="card-img-top" alt="Image" />
-          </Fade>
-          <div className="card-body">
-          <Fade direction="up" triggerOnce={true} duration={1500}>
-            <h6 className="font-weight-medium">
-              <a href="javascript:void(0)" className="linking" style={{color:"#19b786"}}>
-              Landing Web Pages
-              </a>
-            </h6>
-            </Fade>
-          </div>
-        </div>
-      </div>
+     
       {/* Add more columns as needed */}
 
     </div>
@@ -198,7 +181,7 @@ We at Desertbyte technology provide creative design solutions and services for c
         <h1 className="text-center mb-4 text-white">Get a Quote</h1>
         <p className="text-center text-white mb-4">For further inquiries kindly call us 24/7</p>
         <div className="d-flex justify-content-center">
-        <a href="mailto:khalidhusen000@gmail.com" target="_blank"><button className="btn btn-green text-dark mx-2" style={{background:"none", border:"1px solid white"}}>Get a Quote</button></a>
+        <HashLink to="/home#contact"><button className="btn btn-green text-dark mx-2" style={{background:"none", border:"1px solid white"}}>Get a Quote</button></HashLink>
         <a href="tel:+123456789"> <button className="btn btn-green text-dark mx-2" style={{background:"none", border:"1px solid white"}}>Call Us</button></a>
         <a href="https://wa.me/1234567890" target="_blank" rel="noopener noreferrer"><button className="btn btn-green text-dark mx-2" style={{background:"none", border:"1px solid white"}}><FontAwesomeIcon icon={faWhatsapp} /> WhatsApp</button></a>
         </div>
@@ -213,17 +196,17 @@ We at Desertbyte technology provide creative design solutions and services for c
 {/* app service why we need the section starts here */}
 <div className="bg-light py-5 service-5">
       <div className="container">
-        <h2 className="text-center mb-4">Why You Need a Website</h2>
+        <h2 className="text-center mb-4">Why You Need a App</h2>
     <div className="row justify-content-center">
     <div className="col-md-3 col-9 wrap-service5-box mb-4 d-flex justify-content-center ">
     <Fade direction="up" triggerOnce={true} duration={1500}>
     <div className="card card-shadow border-0" style={{ width: '250px', height: '250px', borderRadius: '50%', overflow: 'hidden', display: 'flex', justifyContent: 'center', alignItems: 'center',margin:"0px" }}>
         <div style={{ textAlign: 'center' }}>
-            <FontAwesomeIcon icon={faBriefcase} size="5x" style={{ marginBottom: '10px' }} />
+            <FontAwesomeIcon icon={faThumbsUp} size="5x" style={{ marginBottom: '10px' }} />
             <div className="card-body">
                 <h6 className="font-weight-medium">
                     <a href="javascript:void(0)" className="linking">
-                        Look Professional
+                    Brand Loyalty
                     </a>
                 </h6>
             </div>
@@ -235,11 +218,11 @@ We at Desertbyte technology provide creative design solutions and services for c
 <Fade direction="up" triggerOnce={true} duration={1500}>
     <div className="card card-shadow border-0" style={{ width: '250px', height: '250px', borderRadius: '50%', overflow: 'hidden', display: 'flex', justifyContent: 'center', alignItems: 'center',margin:"0px", backgroundColor:"#7dc456" }}>
         <div style={{ textAlign: 'center' }}>
-            <FontAwesomeIcon icon={faPeopleGroup} size="5x" style={{ marginBottom: '10px' , color:"white"}} />
+            <FontAwesomeIcon icon={faUsers} size="5x" style={{ marginBottom: '10px' , color:"white"}} />
             <div className="card-body">
                 <h6 className="font-weight-medium">
                     <a href="javascript:void(0)" className="linking" style={{color:"white"}}>
-                    Reach more Customers
+                    Customer Engagement
                     </a>
                 </h6>
             </div>
@@ -251,11 +234,11 @@ We at Desertbyte technology provide creative design solutions and services for c
 <Fade direction="up" triggerOnce={true} duration={1500}>
     <div className="card card-shadow border-0" style={{ width: '250px', height: '250px', borderRadius: '50%', overflow: 'hidden', display: 'flex', justifyContent: 'center', alignItems: 'center',margin:"0px" }}>
         <div style={{ textAlign: 'center' }}>
-            <FontAwesomeIcon icon={faHandshake} size="5x" style={{ marginBottom: '10px' }} />
+            <FontAwesomeIcon icon={faBarcode} size="5x" style={{ marginBottom: '10px' }} />
             <div className="card-body">
                 <h6 className="font-weight-medium">
                     <a href="javascript:void(0)" className="linking">
-                    Trust & Good Impression
+                    Streamline Operations
                     </a>
                 </h6>
             </div>
@@ -269,11 +252,11 @@ We at Desertbyte technology provide creative design solutions and services for c
 <Fade direction="up" triggerOnce={true} duration={1500}>
     <div className="card card-shadow border-0" style={{ width: '250px', height: '250px', borderRadius: '50%', overflow: 'hidden', display: 'flex', justifyContent: 'center', alignItems: 'center',margin:"0px", backgroundColor:"#7dc456" }}>
         <div style={{ textAlign: 'center' }}>
-            <FontAwesomeIcon icon={faGoogle} size="5x" style={{ marginBottom: '10px' , color:"white"}} />
+            <FontAwesomeIcon icon={faGooglePlay} size="5x" style={{ marginBottom: '10px' , color:"white"}} />
             <div className="card-body">
                 <h6 className="font-weight-medium">
                     <a href="javascript:void(0)" className="linking" style={{color:"white"}}>
-                    Be on Google
+                    Be on Playstore/Appstrore
                     </a>
                 </h6>
             </div>

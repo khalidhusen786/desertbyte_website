@@ -5,6 +5,7 @@ import web_img from "../../assets/hero.png";
 import header_video from "../../assets/headerbackground.mp4";
 import { TypeAnimation } from "react-type-animation";
 import { Fade } from "react-awesome-reveal";
+import { HashLink } from 'react-router-hash-link';
 
 function Header() {
   const [showForm, setShowForm] = useState(false);
@@ -59,10 +60,10 @@ function Header() {
                 
                 <Fade direction="up" triggerOnce={true} duration={1500}>
                 <div>
-                <a href="mailto:khalidhusen000@gmail.com" target="_blank"><button className="btn btn-green text-white mx-0">
+                <HashLink to="/home#contact"><button className="btn btn-green text-white mx-0">
                   Get a Quote
                 </button>
-                </a>
+                </HashLink>
                 
                
     

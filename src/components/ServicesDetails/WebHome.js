@@ -31,9 +31,7 @@ const WebHome=()=> {
          </h4>
          </Fade>
          <Fade direction="down" triggerOnce={true} duration={1500}>
-           <p className="text-white animate__animated animate__slideInLeft mb-4 pb-2" style={{textAlign:"justify"}}>We’re a full-service web design company dedicated to develop customized and responsive web development solutions that are user-friendly, and reliable. The websites we design are highly engaging and ensure a good user experience.
-
-We at Desertbyte technology provide creative design solutions and services for clients across Qatar.</p>
+           <p className="text-white animate__animated animate__slideInLeft mb-4 pb-2" style={{textAlign:"justify"}}>Desertbyte Technology crafts captivating websites for Qatar clients, prioritizing user-friendliness and reliability. Elevate your online presence with our innovative solutions today</p>
 </Fade>
 
 <Fade direction="up" triggerOnce={true} duration={1500}>

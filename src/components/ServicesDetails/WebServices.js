@@ -8,6 +8,7 @@ import weblanding from '../../assets/weblanding.png'
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faWhatsapp } from '@fortawesome/free-brands-svg-icons';
 import { Fade } from "react-awesome-reveal";
+import { HashLink } from "react-router-hash-link";
 const WebServices = () => {
   return (
     <div className="bg-light py-5 service-5">
@@ -109,7 +110,7 @@ const WebServices = () => {
           <div className="card-body">
           <Fade direction="up" triggerOnce={true} duration={1500}>
             <h6 className="font-weight-medium">
-              <a href="javascript:void(0)" className="linking" style={{color:"#19b786"}}>
+              <a href="javascript:void(0)" className="linking">
               Landing Web Pages
               </a>
             </h6>
@@ -129,7 +130,7 @@ const WebServices = () => {
         <h1 className="text-center mb-4 text-white">Get a Quote</h1>
         <p className="text-center text-white mb-4">For further inquiries kindly call us 24/7</p>
         <div className="d-flex justify-content-center">
-        <a href="mailto:khalidhusen000@gmail.com" target="_blank"><button className="btn btn-green text-dark mx-2" style={{background:"none", border:"1px solid white"}}>Get a Quote</button></a>
+        <HashLink to="/home#contact"><button className="btn btn-green text-dark mx-2" style={{background:"none", border:"1px solid white"}}>Get a Quote</button></HashLink>
         <a href="tel:+123456789"> <button className="btn btn-green text-dark mx-2" style={{background:"none", border:"1px solid white"}}>Call Us</button></a>
         <a href="https://wa.me/1234567890" target="_blank" rel="noopener noreferrer"><button className="btn btn-green text-dark mx-2" style={{background:"none", border:"1px solid white"}}><FontAwesomeIcon icon={faWhatsapp} /> WhatsApp</button></a>
         </div>

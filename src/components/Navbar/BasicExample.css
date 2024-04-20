@@ -1,10 +1,10 @@
 .navbar.navbar-transparent {
-  position: fixed;
+  /* position: fixed; */
   top: 0;
   left: 0;
   width: 100%;
   background-color: transparent; /* Set your desired background color */
-  z-index: 1000; /* Ensure navbar stays above other content */
+  z-index: 1000;  /*Ensure navbar stays above other content*/
 
 }
 
@@ -25,7 +25,17 @@
 .navbar.navbar-transparent {
   transition: background-color 0.3s, box-shadow 0.3s;
 }
+.img-custom{
+  height: 35px;
+}
 
+/* for navbar when we scroll down */
+.navbar-scroll{
+  background-color: #6c7676;
+  transition: background-color 0.3s, box-shadow 0.3s;
+  box-shadow: rgba(0, 0, 0, 0.02) 0px 1px 3px 0px, rgba(27, 31, 35, 0.15) 0px 0px 0px 1px;
+
+}
 /* Adjust margin for smaller screens */
 @media (max-width: 768px) {
   .navbar.navbar-transparent {
@@ -71,7 +81,6 @@
     }
     .navbar.navbar-brand2 {
         margin: 0rem; /* Initially no margin */
-        position: absolute;
 
       }
   }
