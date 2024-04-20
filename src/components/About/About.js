@@ -22,7 +22,7 @@ const About = () => {
               <div className="col-12 col-xl-11">
                 <h2 className="h1 mb-3">Who Are We?</h2>
                 <p className="lead fs-4 text-secondary mb-3">We help people to build incredible brands and superior products. Our perspective is to furnish outstanding captivating services.</p>
-                <p className="mb-5">Nullam gravida orci ac luctus molestie. Fusce finibus congue erat, non aliquam magna tincidunt at. Aenean lacinia arcu ex, sed pharetra nibh porta a. Curabitur vel consequat nibh, ac interdum nisl. Nunc pulvinar nec massa vitae sollicitudin.</p>
+                <p className="mb-5">We aim to help our customers shine online. We'll guide you in boosting your brand, expanding your global web presence, and building stronger connections with your audience.</p>
                 <div className="row gy-4 gy-md-0 gx-xxl-5X">
                   <div className="col-12 col-md-6">
                     <div className="d-flex">

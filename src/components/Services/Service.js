@@ -51,7 +51,9 @@ const Service = () => {
                   <p className="mt-3">You can rely on our amazing features list and also our customer services.</p>
          
                   
-                  <a href="#" className="btn btn-success-gradiant btn-md border-0 text-white"><span>View Details</span></a>
+                  <Link to="/app-development" className="btn btn-success-gradiant btn-md border-0 text-white" onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}>
+  <span>View Details</span>
+</Link>
                  
                 </div>
                 </Fade>
@@ -67,7 +69,10 @@ const Service = () => {
                 <div className="">
                   <h6 className="font-weight-medium"><a href="javascript:void(0)" className="linking">Digital Marketing</a></h6>
                   <p className="mt-3">You can rely on our amazing features list and also our customer services.</p>
-                  <a href="#" className="btn btn-success-gradiant btn-md border-0 text-white"><span>View Details</span></a>
+                  
+                  <Link to="/digital-marketing" className="btn btn-success-gradiant btn-md border-0 text-white" onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}>
+  <span>View Details</span>
+</Link>
                 </div>
                 </Fade>
               </div>
@@ -82,7 +87,9 @@ const Service = () => {
                   <h6 className="font-weight-medium"><a href="javascript:void(0)" className="linking">Branding & Designing
 </a></h6>
                   <p className="mt-3">You can rely on our amazing features list and also our customer services.</p>
-                  <a href="#" className="btn btn-success-gradiant btn-md border-0 text-white"><span>View Details</span></a>
+                  <Link to="/branding-designing" className="btn btn-success-gradiant btn-md border-0 text-white" onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}>
+  <span>View Details</span>
+</Link>
                 </div>
                 </Fade>
               </div>
@@ -96,7 +103,9 @@ const Service = () => {
                 <div className="">
                   <h6 className="font-weight-medium"><a href="javascript:void(0)" className="linking">Social Media Management</a></h6>
                   <p className="mt-3">You can rely on our amazing features list and also our customer services.</p>
-                  <a href="#" className="btn btn-success-gradiant btn-md border-0 text-white"><span>View Details</span></a>
+                  <Link to="/social-media-management" className="btn btn-success-gradiant btn-md border-0 text-white" onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}>
+  <span>View Details</span>
+</Link>
                 </div>
                 </Fade>
               </div>

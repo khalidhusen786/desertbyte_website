@@ -7,6 +7,13 @@ import webecommerce from '../../assets/webecommerce.png'
 import webcustom from '../../assets/webcustom.png'
 import webmaintance from '../../assets/webmaintance.png'
 import weblanding from '../../assets/weblanding.png'
+import branding_img from '../../assets/branding & design/branding_img.png'
+import logo_design from '../../assets/branding & design/logo_design.png'
+import business_card from '../../assets/branding & design/business_card.png'
+import graphic_design from '../../assets/branding & design/graphic_design.png'
+import packeging_design from '../../assets/branding & design/packeging_design.png'
+import print_design from '../../assets/branding & design/print_design.png'
+import brand_consulting from '../../assets/branding & design/brand_consulting.png'
 import header_video from '../../assets/headerbackground.mp4'
 import web1 from "../../assets/web1.png";
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
@@ -65,7 +72,7 @@ const Branding_DesigningServiceDetails=()=> {
          </div>
          <div className="col-lg-6 text-center text-lg-end overflow-hidden">
          <Fade direction="right" triggerOnce={true} duration={1500}>
-           <img className="img-fluid" src={web_img} alt="" />
+           <img className="img-fluid" src={branding_img} alt="" />
            </Fade>
          </div>
        </div>
@@ -87,7 +94,7 @@ const Branding_DesigningServiceDetails=()=> {
       
         <div className="card card-shadow border-0" >
         <Fade direction="up" triggerOnce={true} duration={1500}>
-          <img src={web1} className="card-img-top" alt="Image" />
+          <img src={logo_design} className="card-img-top" alt="Image" />
           </Fade>
           <div className="card-body">
           <Fade direction="up" triggerOnce={true} duration={1500}>
@@ -105,7 +112,7 @@ const Branding_DesigningServiceDetails=()=> {
       <div className="col-md-3 col-9 wrap-service5-box mb-4">
         <div className="card card-shadow border-0">
         <Fade direction="up" triggerOnce={true} duration={1500}>
-          <img src={webredesign} className="card-img-top" alt="Image" />
+          <img src={business_card} className="card-img-top" alt="Image" />
           </Fade>
           <div className="card-body">
           <Fade direction="up" triggerOnce={true} duration={1500}>
@@ -122,7 +129,7 @@ const Branding_DesigningServiceDetails=()=> {
       <div className="col-md-3 col-9 wrap-service5-box mb-4">
         <div className="card card-shadow border-0">
         <Fade direction="up" triggerOnce={true} duration={1500}>
-          <img src={webecommerce} className="card-img-top" alt="Image" />
+          <img src={graphic_design} className="card-img-top" alt="Image" />
           </Fade>
           <div className="card-body">
           <Fade direction="up" triggerOnce={true} duration={1500}>
@@ -138,7 +145,7 @@ const Branding_DesigningServiceDetails=()=> {
       <div className="col-md-3 col-9 wrap-service5-box mb-4">
         <div className="card card-shadow border-0">
         <Fade direction="up" triggerOnce={true} duration={1500}>
-          <img src={webcustom} className="card-img-top" alt="Image" />
+          <img src={packeging_design} className="card-img-top" alt="Image" />
           </Fade>
           <div className="card-body">
           <Fade direction="up" triggerOnce={true} duration={1500}>
@@ -155,7 +162,7 @@ const Branding_DesigningServiceDetails=()=> {
       <div className="col-md-3 col-9 wrap-service5-box mb-4">
         <div className="card card-shadow border-0">
         <Fade direction="up" triggerOnce={true} duration={1500}>
-          <img src={webmaintance} className="card-img-top" alt="Image" />
+          <img src={print_design} className="card-img-top" alt="Image" />
           </Fade>
           <div className="card-body">
           <Fade direction="up" triggerOnce={true} duration={1500}>
@@ -171,7 +178,7 @@ const Branding_DesigningServiceDetails=()=> {
       <div className="col-md-3 col-9 wrap-service5-box mb-4">
         <div className="card card-shadow border-0">
         <Fade direction="up" triggerOnce={true} duration={1500}>
-          <img src={webmaintance} className="card-img-top" alt="Image" />
+          <img src={brand_consulting} className="card-img-top" alt="Image" />
           </Fade>
           <div className="card-body">
           <Fade direction="up" triggerOnce={true} duration={1500}>

@@ -7,6 +7,13 @@ import webecommerce from '../../assets/webecommerce.png'
 import webcustom from '../../assets/webcustom.png'
 import webmaintance from '../../assets/webmaintance.png'
 import weblanding from '../../assets/weblanding.png'
+import digital_img from '../../assets/digital_marketing/digital_img.png'
+import google_ads from '../../assets/digital_marketing/google_ads.png'
+import shooping_ads from '../../assets/digital_marketing/shooping_ads.png'
+import display_ads from '../../assets/digital_marketing/display_ads.png'
+import instagram_ads2 from '../../assets/digital_marketing/instagram_ads2.png'
+import facebook_ads from '../../assets/digital_marketing/facebook_ads.png'
+import seo from '../../assets/digital_marketing/seo.png'
 import header_video from '../../assets/headerbackground.mp4'
 import web1 from "../../assets/web1.png";
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
@@ -65,7 +72,7 @@ const DigitalMarketingServiceDetail=()=> {
          </div>
          <div className="col-lg-6 text-center text-lg-end overflow-hidden">
          <Fade direction="right" triggerOnce={true} duration={1500}>
-           <img className="img-fluid" src={web_img} alt="" />
+           <img className="img-fluid" src={digital_img} alt="" />
            </Fade>
          </div>
        </div>
@@ -87,7 +94,7 @@ const DigitalMarketingServiceDetail=()=> {
       
         <div className="card card-shadow border-0" >
         <Fade direction="up" triggerOnce={true} duration={1500}>
-          <img src={web1} className="card-img-top" alt="Image" />
+          <img src={google_ads} className="card-img-top" alt="Image" />
           </Fade>
           <div className="card-body">
           <Fade direction="up" triggerOnce={true} duration={1500}>
@@ -105,7 +112,7 @@ const DigitalMarketingServiceDetail=()=> {
       <div className="col-md-3 col-9 wrap-service5-box mb-4">
         <div className="card card-shadow border-0">
         <Fade direction="up" triggerOnce={true} duration={1500}>
-          <img src={webredesign} className="card-img-top" alt="Image" />
+          <img src={shooping_ads} className="card-img-top" alt="Image" />
           </Fade>
           <div className="card-body">
           <Fade direction="up" triggerOnce={true} duration={1500}>
@@ -123,7 +130,7 @@ const DigitalMarketingServiceDetail=()=> {
       <div className="col-md-3 col-9 wrap-service5-box mb-4">
         <div className="card card-shadow border-0">
         <Fade direction="up" triggerOnce={true} duration={1500}>
-          <img src={webecommerce} className="card-img-top" alt="Image" />
+          <img src={display_ads} className="card-img-top" alt="Image" />
           </Fade>
           <div className="card-body">
           <Fade direction="up" triggerOnce={true} duration={1500}>
@@ -139,7 +146,7 @@ const DigitalMarketingServiceDetail=()=> {
       <div className="col-md-3 col-9 wrap-service5-box mb-4">
         <div className="card card-shadow border-0">
         <Fade direction="up" triggerOnce={true} duration={1500}>
-          <img src={webcustom} className="card-img-top" alt="Image" />
+          <img src={instagram_ads2} className="card-img-top" alt="Image" />
           </Fade>
           <div className="card-body">
           <Fade direction="up" triggerOnce={true} duration={1500}>
@@ -156,7 +163,7 @@ const DigitalMarketingServiceDetail=()=> {
       <div className="col-md-3 col-9 wrap-service5-box mb-4">
         <div className="card card-shadow border-0">
         <Fade direction="up" triggerOnce={true} duration={1500}>
-          <img src={webcustom} className="card-img-top" alt="Image" />
+          <img src={facebook_ads} className="card-img-top" alt="Image" />
           </Fade>
           <div className="card-body">
           <Fade direction="up" triggerOnce={true} duration={1500}>
@@ -173,7 +180,7 @@ const DigitalMarketingServiceDetail=()=> {
       <div className="col-md-3 col-9 wrap-service5-box mb-4">
         <div className="card card-shadow border-0">
         <Fade direction="up" triggerOnce={true} duration={1500}>
-          <img src={webmaintance} className="card-img-top" alt="Image" />
+          <img src={seo} className="card-img-top" alt="Image" />
           </Fade>
           <div className="card-body">
           <Fade direction="up" triggerOnce={true} duration={1500}>

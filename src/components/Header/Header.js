@@ -38,7 +38,7 @@ function Header() {
                       1000,
                       "Digital Marketing",
                       1000,
-                      "Branding",
+                      "Branding & Designing",
                       1000,
                       "Social Media Management",
                       1000,

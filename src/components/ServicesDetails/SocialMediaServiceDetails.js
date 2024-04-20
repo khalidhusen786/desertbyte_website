@@ -7,6 +7,13 @@ import webecommerce from '../../assets/webecommerce.png'
 import webcustom from '../../assets/webcustom.png'
 import webmaintance from '../../assets/webmaintance.png'
 import weblanding from '../../assets/weblanding.png'
+import social_img from '../../assets/social_media/social_img.png'
+import page_management from '../../assets/social_media/page_management.png'
+import content_writing from '../../assets/social_media/content_writing.png'
+import photo_shoot from '../../assets/social_media/photo_shoot.png'
+import professional_design from '../../assets/social_media/professional_design.png'
+import performence_reporting from '../../assets/social_media/performence_reporting.png'
+import social_media_kpis from '../../assets/social_media/social_img.png'
 import header_video from '../../assets/headerbackground.mp4'
 import web1 from "../../assets/web1.png";
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
@@ -65,7 +72,7 @@ const SocialMediaServiceDetails=()=> {
          </div>
          <div className="col-lg-6 text-center text-lg-end overflow-hidden">
          <Fade direction="right" triggerOnce={true} duration={1500}>
-           <img className="img-fluid" src={web_img} alt="" />
+           <img className="img-fluid" src={social_img} alt="" />
            </Fade>
          </div>
        </div>
@@ -87,7 +94,7 @@ const SocialMediaServiceDetails=()=> {
       
         <div className="card card-shadow border-0" >
         <Fade direction="up" triggerOnce={true} duration={1500}>
-          <img src={web1} className="card-img-top" alt="Image" />
+          <img src={page_management} className="card-img-top" alt="Image" />
           </Fade>
           <div className="card-body">
           <Fade direction="up" triggerOnce={true} duration={1500}>
@@ -105,7 +112,7 @@ const SocialMediaServiceDetails=()=> {
       <div className="col-md-3 col-9 wrap-service5-box mb-4">
         <div className="card card-shadow border-0">
         <Fade direction="up" triggerOnce={true} duration={1500}>
-          <img src={webredesign} className="card-img-top" alt="Image" />
+          <img src={content_writing} className="card-img-top" alt="Image" />
           </Fade>
           <div className="card-body">
           <Fade direction="up" triggerOnce={true} duration={1500}>
@@ -122,7 +129,7 @@ const SocialMediaServiceDetails=()=> {
       <div className="col-md-3 col-9 wrap-service5-box mb-4">
         <div className="card card-shadow border-0">
         <Fade direction="up" triggerOnce={true} duration={1500}>
-          <img src={webecommerce} className="card-img-top" alt="Image" />
+          <img src={photo_shoot} className="card-img-top" alt="Image" />
           </Fade>
           <div className="card-body">
           <Fade direction="up" triggerOnce={true} duration={1500}>
@@ -138,7 +145,7 @@ const SocialMediaServiceDetails=()=> {
       <div className="col-md-3 col-9 wrap-service5-box mb-4">
         <div className="card card-shadow border-0">
         <Fade direction="up" triggerOnce={true} duration={1500}>
-          <img src={webcustom} className="card-img-top" alt="Image" />
+          <img src={professional_design} className="card-img-top" alt="Image" />
           </Fade>
           <div className="card-body">
           <Fade direction="up" triggerOnce={true} duration={1500}>
@@ -155,13 +162,13 @@ const SocialMediaServiceDetails=()=> {
       <div className="col-md-3 col-9 wrap-service5-box mb-4">
         <div className="card card-shadow border-0">
         <Fade direction="up" triggerOnce={true} duration={1500}>
-          <img src={webmaintance} className="card-img-top" alt="Image" />
+          <img src={performence_reporting} className="card-img-top" alt="Image" />
           </Fade>
           <div className="card-body">
           <Fade direction="up" triggerOnce={true} duration={1500}>
             <h6 className="font-weight-medium">
               <a href="javascript:void(0)" className="linking">
-              Professional Design
+              Performance Reporting
               </a>
             </h6>
             </Fade>
@@ -171,7 +178,7 @@ const SocialMediaServiceDetails=()=> {
       <div className="col-md-3 col-9 wrap-service5-box mb-4">
         <div className="card card-shadow border-0">
         <Fade direction="up" triggerOnce={true} duration={1500}>
-          <img src={webmaintance} className="card-img-top" alt="Image" />
+          <img src={social_media_kpis} className="card-img-top" alt="Image" />
           </Fade>
           <div className="card-body">
           <Fade direction="up" triggerOnce={true} duration={1500}>

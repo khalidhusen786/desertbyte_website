@@ -7,6 +7,12 @@ import webecommerce from '../../assets/webecommerce.png'
 import webcustom from '../../assets/webcustom.png'
 import webmaintance from '../../assets/webmaintance.png'
 import weblanding from '../../assets/weblanding.png'
+import mobile_img from '../../assets/mobile_app/mobile_img.png'
+import custome_app from '../../assets/mobile_app/custome_app.png'
+import app_uiux from '../../assets/mobile_app/app_uiux.png'
+import app_native from '../../assets/mobile_app/app_native.png'
+import app_ecommerce from '../../assets/mobile_app/app_ecommerce.png'
+import app_maintenance from '../../assets/mobile_app/app_maintenance.png'
 import header_video from '../../assets/headerbackground.mp4'
 import web1 from "../../assets/web1.png";
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
@@ -65,7 +71,7 @@ const AppServiceDetails=()=> {
          </div>
          <div className="col-lg-6 text-center text-lg-end overflow-hidden">
          <Fade direction="right" triggerOnce={true} duration={1500}>
-           <img className="img-fluid" src={web_img} alt="" />
+           <img className="img-fluid" src={mobile_img} alt="" />
            </Fade>
          </div>
        </div>
@@ -87,7 +93,7 @@ const AppServiceDetails=()=> {
       
         <div className="card card-shadow border-0" >
         <Fade direction="up" triggerOnce={true} duration={1500}>
-          <img src={web1} className="card-img-top" alt="Image" />
+          <img src={custome_app} className="card-img-top" alt="Image" />
           </Fade>
           <div className="card-body">
           <Fade direction="up" triggerOnce={true} duration={1500}>
@@ -105,7 +111,7 @@ const AppServiceDetails=()=> {
       <div className="col-md-3 col-9 wrap-service5-box mb-4">
         <div className="card card-shadow border-0">
         <Fade direction="up" triggerOnce={true} duration={1500}>
-          <img src={webredesign} className="card-img-top" alt="Image" />
+          <img src={app_uiux} className="card-img-top" alt="Image" />
           </Fade>
           <div className="card-body">
           <Fade direction="up" triggerOnce={true} duration={1500}>
@@ -122,7 +128,7 @@ const AppServiceDetails=()=> {
       <div className="col-md-3 col-9 wrap-service5-box mb-4">
         <div className="card card-shadow border-0">
         <Fade direction="up" triggerOnce={true} duration={1500}>
-          <img src={webecommerce} className="card-img-top" alt="Image" />
+          <img src={app_ecommerce} className="card-img-top" alt="Image" />
           </Fade>
           <div className="card-body">
           <Fade direction="up" triggerOnce={true} duration={1500}>
@@ -138,7 +144,7 @@ const AppServiceDetails=()=> {
       <div className="col-md-3 col-9 wrap-service5-box mb-4">
         <div className="card card-shadow border-0">
         <Fade direction="up" triggerOnce={true} duration={1500}>
-          <img src={webcustom} className="card-img-top" alt="Image" />
+          <img src={app_native} className="card-img-top" alt="Image" />
           </Fade>
           <div className="card-body">
           <Fade direction="up" triggerOnce={true} duration={1500}>
@@ -155,7 +161,7 @@ const AppServiceDetails=()=> {
       <div className="col-md-3 col-9 wrap-service5-box mb-4">
         <div className="card card-shadow border-0">
         <Fade direction="up" triggerOnce={true} duration={1500}>
-          <img src={webmaintance} className="card-img-top" alt="Image" />
+          <img src={app_maintenance} className="card-img-top" alt="Image" />
           </Fade>
           <div className="card-body">
           <Fade direction="up" triggerOnce={true} duration={1500}>
