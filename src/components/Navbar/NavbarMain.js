@@ -51,7 +51,7 @@ function NavbarMain() {
           />
         </Navbar.Brand>
         <Navbar.Toggle aria-controls="basic-navbar-nav" className="bg-light" onClick={() => setIsCollapsed(!isCollapsed)} />
-        <Navbar.Collapse id="basic-navbar-nav" className="justify-content-center align-items-start">
+        <Navbar.Collapse id="basic-navbar-nav" className="justify-content-center align-items-start custom-collapse" >
           <Nav className="d-flex align-items-center">
             <Nav.Link as={Link} to="/home" className="text-white mx-4" style={{ fontWeight: "bold" }} onClick={() => { window.scrollTo({ top: 0, behavior: 'smooth' }); handleNavLinkClick(); }}>
               Home

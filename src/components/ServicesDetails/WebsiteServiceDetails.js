@@ -71,7 +71,7 @@ const WebsiteServiceDetails=()=>{
 {/* Why we need this services starts here */}
       <div className="py-5 service-5" style={{background:"#f6e8d5"}}>
       <div className="container">
-        <h2 className="text-center mb-4">Why You Need an App</h2>
+        <h2 className="text-center mb-4">Why You Need an Website</h2>
         <div className="row justify-content-center">
           <WhyNeed
             icon={faBriefcase}

@@ -12,10 +12,8 @@ const Footer=()=>{
     <div className="row text-center text-md-left">
       <div className="col-md-3 col-lg-3 col-xl-3 mx-auto mt-3">
         <h5 className="text-uppercase mb-4 font-weight-bold text-warning">DesertByte IT Solution</h5>
-        <p>Let’s Work Together!
-Get a Quote and Let’s talk
-Give us a bit of detail on your project and let us help!
-.</p>
+        <p>We Realize What You Want!
+</p>
       </div>
       <div className="col-md-2 col-lg-2 col-xl-2 mx-auto mt-3">
         <h5 className="text-uppercase mb-4 font-weight-bold text-warning">Useful Links</h5>

@@ -41,6 +41,10 @@
   .navbar.navbar-transparent {
       margin: 0;
   }
+  .custom-collapse{
+    background: #6c7676;
+
+  }
 }
 
 
