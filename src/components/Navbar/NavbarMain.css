@@ -45,15 +45,9 @@
 
 
 .btn-green {
-    /* background-color: #53F8A8; */
-    /* background: linear-gradient(to right, green, white); */
-    background: #2cdd9b;
-    background: -webkit-linear-gradient(legacy-direction(to right), #2cdd9b 0%, #1dc8cc 100%);
-    background: -webkit-gradient(linear, left top, right top, from(#2cdd9b), to(#1dc8cc));
-    background: -webkit-linear-gradient(left, #2cdd9b 0%, #1dc8cc 100%);
-    background: -o-linear-gradient(left, #2cdd9b 0%, #1dc8cc 100%);
-    background: linear-gradient(to right, #2cdd9b 0%, #1dc8cc 100%);
-    color: white;
+   
+    background: #ecd1aa;
+    font-weight: bold;
     border-radius: 20px;
     border: none;
     padding: 8px 16px;
@@ -63,7 +57,8 @@
   .btn-green:hover {
     background-color: transparent;
     background: none;
-    border: 1px solid #53F8A8;
+    border: 1px solid #f6e8d5;
+    color: white;
   }
   
   .logo-img {
@@ -86,5 +81,6 @@
   }
 
   .custom-dropdown .dropdown-toggle {
-    color: rgb(24, 24, 24) !important;
+    color: rgb(244, 244, 244) !important;
+    font-weight: bold;
   }

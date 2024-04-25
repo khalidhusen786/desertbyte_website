@@ -1,6 +1,7 @@
 @import url(//fonts.googleapis.com/css?family=Montserrat:300,400,500);
 .service-5 {
   font-family: "Montserrat", sans-serif;
+  background: #f6e8d5;
 	color: #8d97ad;
   font-weight: 300;
 }
@@ -81,4 +82,11 @@
 .service-5 .btn-md {
     padding: 15px 45px;
     font-size: 16px;
+}
+.card{
+  background: #001f3d;
+
+}
+.main-text {
+  color: #ecd1aa;
 }

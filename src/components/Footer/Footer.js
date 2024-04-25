@@ -7,11 +7,11 @@ import { Fade } from "react-awesome-reveal";
 
 const Footer=()=>{
     return(
-<footer className="bg-dark text-white pt-5 pb-4">
+<footer className=" text-white pt-5 pb-4" style={{background:"#001f3d"}}>
   <div className="container text-center text-md-left">
     <div className="row text-center text-md-left">
       <div className="col-md-3 col-lg-3 col-xl-3 mx-auto mt-3">
-        <h5 className="text-uppercase mb-4 font-weight-bold text-warning">DesertByte Technology</h5>
+        <h5 className="text-uppercase mb-4 font-weight-bold text-warning">DesertByte IT Solution</h5>
         <p>Let’s Work Together!
 Get a Quote and Let’s talk
 Give us a bit of detail on your project and let us help!
@@ -55,7 +55,7 @@ Give us a bit of detail on your project and let us help!
     <p>
       Copyright ©2024 All rights reserved by : 
       <a href="#" style={{ textDecoration: "none" }}>
-        <strong className="text-warning"> Desertbyte Technology</strong>
+        <strong className="text-warning"> Desertbyte IT Solution</strong>
       </a>
     </p>
   </div>

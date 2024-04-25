@@ -1,30 +1,31 @@
-
 import React from "react";
 import "./App.css";
 import { BrowserRouter, Route, Routes } from "react-router-dom";
-import Home from "./components/Pages/Home";
-import Website from "./components/Pages/Website";
-import Appdevelopmet from "./components/Pages/Appdevelopment";
-import DigitalMarketing from "./components/Pages/DigitalMarketing";
-import Branding_Designing from "./components/Pages/Branding_Designing";
-import SocialMediaManagement from "./components/Pages/SocialMediaManagement";
-import BasicExample from "./components/Navbar/BasicExample";
+import Home from "./components/Home/Home";
 import Footer from "./components/Footer/Footer";
+import WebsiteServiceDetails from "./components/ServicesDetails/WebsiteServiceDetails";
+import SocialMediaServiceDetails from "./components/ServicesDetails/SocialMediaServiceDetails";
+import AppServiceDetails from "./components/ServicesDetails/AppServiceDetail";
+import DigitalMarketingServiceDetail from "./components/ServicesDetails/DigitalMarketingServiceDetail";
+import BrandingDesigningServiceDetails from "./components/ServicesDetails/BrandingDesigningServiceDetails";
+import NavbarMain from "./components/Navbar/NavbarMain";
 
 function App() {
   return (
     <div className="App">
      
       <BrowserRouter>
+      <NavbarMain/>
         <Routes>
           <Route index element={<Home />} />
           <Route path="/home" element={<Home />} />
-          <Route path="/website-development" element={<Website />} />
-          <Route path="/app-development" element={<Appdevelopmet/>}/>
-          <Route path="/digital-marketing" element={<DigitalMarketing/>}/>
-          <Route path="/branding-designing" element={<Branding_Designing/>}/>
-          <Route path="/social-media-management" element={<SocialMediaManagement/>}/>
+          <Route path="/website-development" element={<WebsiteServiceDetails />} />
+          <Route path="/app-development" element={<AppServiceDetails/>}/>
+          <Route path="/digital-marketing" element={<DigitalMarketingServiceDetail/>}/>
+          <Route path="/branding-designing" element={<BrandingDesigningServiceDetails/>}/>
+          <Route path="/social-media-management" element={<SocialMediaServiceDetails/>}/>
         </Routes>
+<Footer/>
       </BrowserRouter>
    
     </div>

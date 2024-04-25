@@ -1,13 +1,23 @@
-import React from "react";
+import React,{useState} from "react";
 import './Contact.css'
 import 'bootstrap/dist/css/bootstrap.min.css';
+import { Container, Row, Col } from 'react-bootstrap';
 
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faPhone, faEnvelope, faMapMarkerAlt } from '@fortawesome/free-solid-svg-icons';
 import { faFacebookF, faInstagram, faLinkedinIn, faWhatsapp } from '@fortawesome/free-brands-svg-icons';
 import { Fade } from "react-awesome-reveal";
+import DatePicker from 'react-datepicker';
+import 'react-datepicker/dist/react-datepicker.css';
+import TimePicker from 'react-time-picker';
+import 'react-time-picker/dist/TimePicker.css';
+import email_icon from '../../assets/contact/email_icon.png'
 
 const Contact=()=>{
+  const [selectedDate, setSelectedDate] = useState(null);
+  const [selectedTime, setSelectedTime] = useState('12:00');
+
+
     return(
         <div className="contact3 py-5" id="contact" style={{overflowX:"hidden"}}>
       <div className="row">
@@ -43,6 +53,7 @@ const Contact=()=>{
                         <input className="form-control" type="text" placeholder="Phone" />
                       </div>
                     </div>
+
                     <div className="col-lg-11">
                       <div className="form-group mt-2">
                         <textarea className="form-control" rows="3" placeholder="Message"></textarea>
