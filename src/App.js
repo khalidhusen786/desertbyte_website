@@ -9,6 +9,7 @@ import AppServiceDetails from "./components/ServicesDetails/AppServiceDetail";
 import DigitalMarketingServiceDetail from "./components/ServicesDetails/DigitalMarketingServiceDetail";
 import BrandingDesigningServiceDetails from "./components/ServicesDetails/BrandingDesigningServiceDetails";
 import NavbarMain from "./components/Navbar/NavbarMain";
+import Page404NotFound from "./components/404NotFound/Page404NotFound";
 
 function App() {
   return (
@@ -24,6 +25,7 @@ function App() {
           <Route path="/digital-marketing" element={<DigitalMarketingServiceDetail/>}/>
           <Route path="/branding-designing" element={<BrandingDesigningServiceDetails/>}/>
           <Route path="/social-media-management" element={<SocialMediaServiceDetails/>}/>
+          <Route path="*" element={<Page404NotFound />} /> 
         </Routes>
 <Footer/>
       </BrowserRouter>

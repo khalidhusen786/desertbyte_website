@@ -1,8 +1,10 @@
 import React from "react";
 import { Fade } from "react-awesome-reveal";
 import { Link } from 'react-router-dom';
+import { useTranslation } from 'react-i18next';
 
 const HomeServiceSection = ({ icon, title, description, linkTo }) => {
+  const { t } = useTranslation();
   return (
     <div className="col-md-4 wrap-service5-box">
       <div className="card card-shadow border-0 mb-4" style={{background:"#001f3d"}}>
@@ -15,7 +17,7 @@ const HomeServiceSection = ({ icon, title, description, linkTo }) => {
               </h6>
               <p className="mt-3 text-white">{description}</p>
               <Link to={linkTo} className="btn btn-green btn-md" onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}>
-                <span>View Details</span>
+                <span>{t('services.view_detail')}</span>
               </Link>
             </div>
           </Fade>

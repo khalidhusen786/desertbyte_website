@@ -5,14 +5,16 @@ import Contact from "../Contact/Contact";
 import "bootstrap/dist/css/bootstrap.min.css";
 import background_home from '../../assets/header/background_home.mp4'
 import CustomHeader from "../CustomHeader/CustomHeader";
+import { useTranslation } from 'react-i18next';
 
 
 const Home=()=>{
+    const { t } = useTranslation();
     return(
         <>
        <CustomHeader
 backgroundSource={background_home}
-headingText="Take Your Business To The Next Level We Realize What You Want!"
+headingText={t('home.homeHeading')}
 subheadingText=""
 />
       <Service/>

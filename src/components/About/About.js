@@ -3,8 +3,9 @@ import whychooseus from '../../assets/whychooseus_img.jpg'
 import visionaryteam from "../../assets/visionaryteam_img.jpg"
 import about_img from '../../assets/about_img.jpg'
 import { Fade } from "react-awesome-reveal";
-
+import { useTranslation } from 'react-i18next';
 const About = () => {
+  const { t } = useTranslation();
   return (
     <section className="py-3 py-md-5 py-xl-8" id='about' style={{backgroundColor:"#001f3d"}}>
       <div className="container">
@@ -20,9 +21,9 @@ const About = () => {
             <div className="row justify-content-xl-center">
             <Fade direction="up" triggerOnce={true} duration={1500}>
               <div className="col-12 col-xl-11">
-                <h2 className="h1 mb-3 text-white">Who Are We?</h2>
-                <p className="lead fs-4 text-white mb-3">We help people to build incredible brands and superior products. Our perspective is to furnish outstanding captivating services.</p>
-                <p className="mb-5">We aim to help our customers shine online. We'll guide you in boosting your brand, expanding your global web presence, and building stronger connections with your audience.</p>
+                <h2 className="h1 mb-3 text-white">{t('about.title')}</h2>
+                <p className="lead fs-4 text-white mb-3">{t('about.title_discription')}</p>
+                <p className="mb-5 text-white">{t('about.title_sub')}</p>
                 <div className="row gy-4 gy-md-0 gx-xxl-5X">
                   <div className="col-12 col-md-6">
                     <div className="d-flex">
@@ -32,8 +33,8 @@ const About = () => {
                         </svg>
                       </div>
                       <div>
-                        <h4 className="mb-3 text-white">Versatile Brand</h4>
-                        <p className="text-white mb-0">We are crafting a digital method that subsists life across all mediums.</p>
+                        <h4 className="mb-3 text-white">{t('about.versatile_brand')}</h4>
+                        <p className="text-white mb-0">{t('about.versatile_brand_discription')}</p>
                       </div>
                     </div>
                   
@@ -47,8 +48,8 @@ const About = () => {
                         </svg>
                       </div>
                       <div>
-                        <h4 className="mb-3 text-white">Digital Agency</h4>
-                        <p className="text-white mb-0">We believe in innovation by merging primary with elaborate ideas.</p>
+                        <h4 className="mb-3 text-white">{t('about.digital_agency')}</h4>
+                        <p className="text-white mb-0">{t('about.digital_agency_discriptiopn')}</p>
                       </div>
                     </div>
                   </div>
@@ -72,8 +73,8 @@ const About = () => {
               </div>
               <div className="col-md-7">
                 <div className="card-body p-0">
-                  <h2 className="card-title h4 mb-3">Why Choose Us?</h2>
-                  <p className="card-text lead">With years of experience and deep industry knowledge, we have a proven track record of success and are pushing ourselves to stay ahead of the curve.</p>
+                  <h2 className="card-title h4 mb-3">{t('about.why_choose_us')}</h2>
+                  <p className="card-text lead">{t('about.why_choose_us_discription')}</p>
                 </div>
               </div>
             </div>
@@ -90,8 +91,8 @@ const About = () => {
               </div>
               <div className="col-md-7">
                 <div className="card-body p-0">
-                  <h2 className="card-title h4 mb-3">Visionary Team</h2>
-                  <p className="card-text lead">With a team of visionary engineers, developers, and creative minds, we embark on a journey to transform complex challenges into ingenious technological solutions.</p>
+                  <h2 className="card-title h4 mb-3">{t('about.visionary_team')}</h2>
+                  <p className="card-text lead">{t('about.visionary_team_discription')}</p>
                 </div>
               </div>
             </div>

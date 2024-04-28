@@ -15,16 +15,19 @@ import { faPeopleGroup,faHandshake,faBriefcase } from '@fortawesome/free-solid-s
 import {faGoogle } from '@fortawesome/free-brands-svg-icons';
 import WhyNeed from "./WhyNeed";
 import GetQuoteSection from "./GetQuoteSection";
+import { useTranslation } from 'react-i18next';
 
 const WebsiteServiceDetails=()=>{
+  const { t } = useTranslation();
+  
     return (
         <>
         {/* Header section starts here */}
         <CustomHeader
       backgroundSource={background_main}
       sub_image={sub_website}
-    headingText="Boost Your Business's Online Visibility With Our Expert Web Service."
-    subheadingText ="Desertbyte Crafts Captivating Websites for Qatar Clients, Prioritizing User-Friendliness and Reliability. Elevate Your Online Presence With Our Innovative Solutions Today."
+    headingText={t('website.homeHeading')}
+    subheadingText ={t('website.subHeading')}
     />
     {/* Header section ends here */}
 
@@ -32,32 +35,32 @@ const WebsiteServiceDetails=()=>{
 <div className="py-5 service-5" style={{ background: "#f6e8d5" }}>
         <div className="container">
           <Fade direction="down" triggerOnce={true} duration={1500}>
-            <h2 className="text-center mb-4 text-dark">Our Web Solutions</h2>
+            <h2 className="text-center mb-4 text-dark">{t('web_services.title')}</h2>
           </Fade>
           <div className="row justify-content-center">
             <ServiceSection
               imageSrc={web1}
-              linkText="Brand New Websites"
+              linkText={t('web_services.new_web')}
             />
             <ServiceSection
               imageSrc={webredesign}
-              linkText="Website Redesign"
+              linkText={t('web_services.redesign_web')}
             />
             <ServiceSection
               imageSrc={webecommerce}
-              linkText="eCommerce Websites - CMS"
+              linkText={t('web_services.ecommerce_web')}
             />
             <ServiceSection
               imageSrc={webcustom}
-              linkText="Custom Websites"
+              linkText={t('web_services.custome_web')}
             />
             <ServiceSection
               imageSrc={webmaintance}
-              linkText="Website Maintenance"
+              linkText={t('web_services.maintenance_web')}
             />
             <ServiceSection
               imageSrc={weblanding}
-              linkText="Landing Web Pages"
+              linkText={t('web_services.landing_web')}
             />
           </div>
         </div>
@@ -71,27 +74,27 @@ const WebsiteServiceDetails=()=>{
 {/* Why we need this services starts here */}
       <div className="py-5 service-5" style={{background:"#f6e8d5"}}>
       <div className="container">
-        <h2 className="text-center mb-4">Why You Need an Website</h2>
+        <h2 className="text-center mb-4">{t('whyneed_web.title')}</h2>
         <div className="row justify-content-center">
           <WhyNeed
             icon={faBriefcase}
             backgroundColor="#ffffff"
-            heading="Look Professional"
+            heading={t('whyneed_web.look_professional')}
           />
           <WhyNeed
             icon={faPeopleGroup}
             backgroundColor="#7dc456"
-            heading="Reach More Customers"
+            heading={t('whyneed_web.customer')}
           />
           <WhyNeed
             icon={faHandshake}
             backgroundColor="#ffffff"
-            heading="Trust & Good Impression"
+            heading={t('whyneed_web.trust')}
           />
           <WhyNeed
             icon={faGoogle}
             backgroundColor="#7dc456"
-            heading="Be on Google"
+            heading={t('whyneed_web.google')}
           />
         </div>
       </div>

@@ -13,16 +13,18 @@ import CustomHeader from '../CustomHeader/CustomHeader';
 import WhyNeed from './WhyNeed';
 import ServiceSection from './ServiceSection';
 import GetQuoteSection from './GetQuoteSection';
+import { useTranslation } from 'react-i18next';
 
 const BrandingDesigningServiceDetails=()=> {
+  const { t } = useTranslation();
   return (
 /* Header Section starts here */
     <>
     <CustomHeader
 backgroundSource={background_branding}
 // sub_image={digital_sub}
-headingText="Enhance Your Design and Branding with Our Solutions, Create an Eye-Catching Brand Identity"
-subheadingText ="At Desertbyte, we're pioneers in crafting compelling brand stories and striking designs that leave a lasting impact. Let our innovative approach elevate your brand presence and set you apart from the crowd.."
+headingText={t('branding.homeHeading')}
+subheadingText ={t('branding.subHeading')}
 />
 {/* Header section ends here */}
 
@@ -30,32 +32,32 @@ subheadingText ="At Desertbyte, we're pioneers in crafting compelling brand stor
 <div className="py-5 service-5" style={{background:"#f6e8d5"}}>
       <div className="container">
         <Fade direction="down" triggerOnce={true} duration={1500}>
-          <h2 className="text-center mb-4">Our Branding & Designing Solutions</h2>
+          <h2 className="text-center mb-4">{t('branding_services.title')}</h2>
         </Fade>
         <div className="row justify-content-center">
           <ServiceSection
             imageSrc={logo_design}
-            linkText="Logo Design"
+            linkText={t('branding_services.logo')}
           />
           <ServiceSection
             imageSrc={business_card}
-            linkText="Business Card Design"
+            linkText={t('branding_services.business_card')}
           />
           <ServiceSection
             imageSrc={graphic_design}
-            linkText="Graphic Design"
+            linkText={t('branding_services.graphic')}
           />
           <ServiceSection
             imageSrc={packeging_design}
-            linkText="Packaging Design"
+            linkText={t('branding_services.packaging')}
           />
           <ServiceSection
             imageSrc={print_design}
-            linkText="Print Design"
+            linkText={t('branding_services.print')}
           />
           <ServiceSection
             imageSrc={brand_consulting}
-            linkText="Brand Strategy Consulting"
+            linkText={t('branding_services.consulting')}
           />
         </div>
       </div>
@@ -70,27 +72,27 @@ subheadingText ="At Desertbyte, we're pioneers in crafting compelling brand stor
 {/*  why we need this services  the section starts here */}
 <div className="py-5 service-5" style={{background:"#f6e8d5"}}>
       <div className="container">
-        <h2 className="text-center mb-4">Why You Need Branding & Designing</h2>
+        <h2 className="text-center mb-4">{t('whyneed_branding.title')}</h2>
         <div className="row justify-content-center">
           <WhyNeed
             icon={faStar}
             backgroundColor="#ffffff"
-            heading="Stand Out"
+            heading={t('whyneed_branding.stand')}
           />
           <WhyNeed
             icon={faShieldAlt}
             backgroundColor="#7dc456"
-            heading="Build Trust"
+            heading={t('whyneed_branding.trust')}
           />
           <WhyNeed
             icon={faLightbulb}
             backgroundColor="#ffffff"
-            heading="Boost Recognition"
+            heading={t('whyneed_branding.boost')}
           />
           <WhyNeed
             icon={faMoneyBillWave}
             backgroundColor="#7dc456"
-            heading="Increase Sales"
+            heading={t('whyneed_branding.sales')}
           />
         </div>
       </div>

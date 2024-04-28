@@ -14,16 +14,17 @@ import CustomHeader from '../CustomHeader/CustomHeader';
 import ServiceSection from './ServiceSection';
 import WhyNeed from './WhyNeed';
 import GetQuoteSection from './GetQuoteSection';
-
+import { useTranslation } from 'react-i18next';
 const SocialMediaServiceDetails=()=> {
+  const { t } = useTranslation();
   return (
     <>
     {/* Header Section starts here */}
     <CustomHeader
 backgroundSource={background_main}
 sub_image={sub_social}
-headingText="Enhance Social Media with Our Solutions, Attracts Cutomers and Boosts Sales Effortlessly."
-subheadingText ="At Desertbyte, we specialize in crafting dynamic apps that redefine user experience. Let us turn your app dreams into digital reality and propel your business forward."
+headingText={t('social.homeHeading')}
+subheadingText ={t('social.subHeading')}
 />
 {/* Header Section ends here */}
 
@@ -31,32 +32,32 @@ subheadingText ="At Desertbyte, we specialize in crafting dynamic apps that rede
 <div className="py-5 service-5" style={{background:"#f6e8d5"}}>
       <div className="container">
         <Fade direction="down" triggerOnce={true} duration={1500}>
-          <h2 className="text-center mb-4">Our Social Media Management Solutions</h2>
+          <h2 className="text-center mb-4">{t('social_services.title')}</h2>
         </Fade>
         <div className="row justify-content-center">
           <ServiceSection
             imageSrc={page_management}
-            linkText="Pages Management"
+            linkText={t('social_services.page')}
           />
           <ServiceSection
             imageSrc={content_writing}
-            linkText="Content Writing"
+            linkText={t('social_services.content')}
           />
           <ServiceSection
             imageSrc={photo_shoot}
-            linkText="Video & Photo shoot"
+            linkText={t('social_services.shooting')}
           />
           <ServiceSection
             imageSrc={professional_design}
-            linkText="Professional Design"
+            linkText={t('social_services.professional')}
           />
           <ServiceSection
             imageSrc={performence_reporting}
-            linkText="Performance Reporting"
+            linkText={t('social_services.reporting')}
           />
           <ServiceSection
             imageSrc={social_media_kpis}
-            linkText="Social Media Goals & KPIs"
+            linkText={t('social_services.kpis')}
           />
         </div>
       </div>
@@ -71,27 +72,27 @@ subheadingText ="At Desertbyte, we specialize in crafting dynamic apps that rede
 {/*  why we need this services  section starts here */}
 <div className="py-5 service-5" style={{background:"#f6e8d5"}}>
       <div className="container">
-        <h2 className="text-center mb-4">Why You Need Social Media Management</h2>
+        <h2 className="text-center mb-4">{t('whyneed_social.title')}</h2>
         <div className="row justify-content-center">
           <WhyNeed
             icon={faEye}
             backgroundColor="#ffffff"
-            heading="Enhanced Brand Visibility"
+            heading={t('whyneed_social.brand')}
           />
           <WhyNeed
             icon={faComments}
             backgroundColor="#7dc456"
-            heading="Improved Customer Engagement"
+            heading={t('whyneed_social.customer')}
           />
           <WhyNeed
             icon={faShareAlt}
             backgroundColor="#ffffff"
-            heading="Effective Content Distribution"
+            heading={t('whyneed_social.content')}
           />
           <WhyNeed
             icon={faChartBar}
             backgroundColor="#7dc456"
-            heading="Data-Driven Insights"
+            heading={t('whyneed_social.insight')}
           />
         </div>
       </div>

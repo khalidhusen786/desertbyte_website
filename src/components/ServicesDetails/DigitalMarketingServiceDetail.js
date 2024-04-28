@@ -14,16 +14,18 @@ import CustomHeader from '../CustomHeader/CustomHeader';
 import WhyNeed from './WhyNeed';
 import GetQuoteSection from './GetQuoteSection';
 import ServiceSection from './ServiceSection';
+import { useTranslation } from 'react-i18next';
 
 const DigitalMarketingServiceDetail=()=> {
+  const { t } = useTranslation();
   return (
     <>
     {/* Header Section starts here */}
     <CustomHeader
 backgroundSource={background_main}
 sub_image={digital_sub}
-headingText="Improve Your Digital Marketing With Our Solutions, Making Your Online Presence Stronger."
-subheadingText ="At Desertbyte, we excel in revolutionizing digital marketing strategies that redefine audience engagement. Let our expertise transform your marketing vision into reality."
+headingText={t('digital.homeHeading')}
+subheadingText ={t('digital.subHeading')}
 />
 {/* Header section nds here */}
 
@@ -32,32 +34,32 @@ subheadingText ="At Desertbyte, we excel in revolutionizing digital marketing st
 <div className="bg-light py-5 service-5" style={{ background: "#f6e8d5" }}>
       <div className="container">
         <Fade direction="down" triggerOnce={true} duration={1500}>
-          <h2 className="text-center mb-4">Our Digital Marketing Solutions</h2>
+          <h2 className="text-center mb-4">{t('digital_services.title')}</h2>
         </Fade>
         <div className="row justify-content-center">
           <ServiceSection
             imageSrc={google_ads}
-            linkText="Google Search Advertising"
+            linkText={t('digital_services.google_ad')}
           />
           <ServiceSection
             imageSrc={shooping_ads}
-            linkText="Shopping Ads"
+            linkText={t('digital_services.shopping_ad')}
           />
           <ServiceSection
             imageSrc={display_ads}
-            linkText="Display Advertising"
+            linkText={t('digital_services.display_ad')}
           />
           <ServiceSection
             imageSrc={instagram_ads2}
-            linkText="Instagram Advertising"
+            linkText={t('digital_services.instagram_ad')}
           />
           <ServiceSection
             imageSrc={facebook_ads}
-            linkText="Facebook Advertising"
+            linkText={t('digital_services.facebook_ad')}
           />
           <ServiceSection
             imageSrc={seo}
-            linkText="Search Engine Optimization (SEO)"
+            linkText={t('digital_services.seo')}
           />
         </div>
       </div>
@@ -73,27 +75,27 @@ subheadingText ="At Desertbyte, we excel in revolutionizing digital marketing st
 {/*  why we need this services the section starts here */}
 <div className="py-5 service-5" style={{background:"#f6e8d5"}}>
       <div className="container">
-        <h2 className="text-center mb-4">Why You Need Digital Marketing</h2>
+        <h2 className="text-center mb-4">{t('whyneed_digital.title')}</h2>
         <div className="row justify-content-center">
           <WhyNeed
             icon={faEye}
             backgroundColor="#ffffff"
-            heading="Increase Online Visibility"
+            heading={t('whyneed_digital.visibility')}
           />
           <WhyNeed
             icon={faBullseye}
             backgroundColor="#7dc456"
-            heading="Reach Targeted Audiences"
+            heading={t('whyneed_digital.audience')}
           />
           <WhyNeed
             icon={faHandshake}
             backgroundColor="#ffffff"
-            heading="Reach Targeted Audiences"
+            heading={t('whyneed_digital.brand')}
           />
           <WhyNeed
             icon={faChartLine}
             backgroundColor="#7dc456"
-            heading="Track and Measure Performance"
+            heading={t('whyneed_digital.track')}
           />
         </div>
       </div>

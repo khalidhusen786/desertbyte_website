@@ -4,37 +4,39 @@ import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faHome, faEnvelope, faPhone } from '@fortawesome/free-solid-svg-icons';
 import { faFacebook, faTwitter, faInstagram, faLinkedin } from '@fortawesome/free-brands-svg-icons';
 import { Fade } from "react-awesome-reveal";
+import { useTranslation } from 'react-i18next';
 
 const Footer=()=>{
+  const { t } = useTranslation();
     return(
 <footer className=" text-white pt-5 pb-4" style={{background:"#001f3d"}}>
   <div className="container text-center text-md-left">
     <div className="row text-center text-md-left">
       <div className="col-md-3 col-lg-3 col-xl-3 mx-auto mt-3">
-        <h5 className="text-uppercase mb-4 font-weight-bold text-warning">DesertByte IT Solution</h5>
-        <p>We Realize What You Want!
+        <h5 className="text-uppercase mb-4 font-weight-bold text-warning">{t('footer.title')}</h5>
+        <p>{t('footer.sub_title')}
 </p>
       </div>
       <div className="col-md-2 col-lg-2 col-xl-2 mx-auto mt-3">
-        <h5 className="text-uppercase mb-4 font-weight-bold text-warning">Useful Links</h5>
+        <h5 className="text-uppercase mb-4 font-weight-bold text-warning">{t('footer.useful_link')}</h5>
         <p>
-          <a href="#home" className="text-white" style={{ textDecoration: "none" }}>Home</a>
+          <a href="#home" className="text-white" style={{ textDecoration: "none" }}>{t('navbar.home')}</a>
         </p>
         <p>
-          <a href="#about" className="text-white" style={{ textDecoration: "none" }}>About</a>
+          <a href="#about" className="text-white" style={{ textDecoration: "none" }}>{t('navbar.about')}</a>
         </p>
         <p>
-          <a href="#services" className="text-white" style={{ textDecoration: "none" }}>Services</a>
+          <a href="#services" className="text-white" style={{ textDecoration: "none" }}>{t('navbar.services')}</a>
         </p>
         <p>
-          <a href="#contact" className="text-white" style={{ textDecoration: "none" }}>Contact</a>
+          <a href="#contact" className="text-white" style={{ textDecoration: "none" }}>{t('navbar.contact')}</a>
         </p>
       </div>
       <div className="col-md-4 col-lg-3 col-xl-3 mx-auto mt-3">
-        <h5 className="text-uppercase mb-4 font-weight-bold text-warning">Contact</h5>
+        <h5 className="text-uppercase mb-4 font-weight-bold text-warning">{t('footer.contacts')}</h5>
         <p>
   <FontAwesomeIcon icon={faHome} style={{ marginRight: '0.5em' }} />
-  Alkhairiyat Doha Qatar
+  {t('footer.address')}
 </p>
 <p>
   <FontAwesomeIcon icon={faEnvelope} style={{ marginRight: '0.5em' }} />
@@ -42,7 +44,7 @@ const Footer=()=>{
 </p>
 <p>
   <FontAwesomeIcon icon={faPhone} style={{ marginRight: '0.5em' }} />
-  +974-1234567899809
+  {t('footer.phone')}
 </p>
 
       </div>
@@ -51,9 +53,9 @@ const Footer=()=>{
       <div className="row align-items-center">
   <div className="col-md-7 col-lg-8">
     <p>
-      Copyright ©2024 All rights reserved by : 
+    {t('footer.copyright')}
       <a href="#" style={{ textDecoration: "none" }}>
-        <strong className="text-warning"> Desertbyte IT Solution</strong>
+        <strong className="text-warning"> {t('footer.title')}</strong>
       </a>
     </p>
   </div>

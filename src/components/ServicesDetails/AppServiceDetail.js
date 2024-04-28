@@ -18,16 +18,18 @@ import CustomHeader from '../CustomHeader/CustomHeader';
 import WhyNeed from './WhyNeed';
 import ServiceSection from './ServiceSection';
 import GetQuoteSection from './GetQuoteSection';
+import { useTranslation } from 'react-i18next';
 
 const AppServiceDetails=()=> {
+  const { t } = useTranslation();
   return (
     <>
     {/* Header Section starts */}
  <CustomHeader
 backgroundSource={background_main}
 sub_image={sub_image4}
-headingText="Boost Your Online Presence with Mobile Apps, Aligning with the Preferences of Today's Users."
-subheadingText ="At Desertbyte, we specialize in crafting dynamic apps that redefine user experience. Let us turn your app dreams into digital reality and propel your business forward."
+headingText={t('app.homeHeading')}
+subheadingText ={t('app.subHeading')}
 />
 
 {/* Header section ends here */}
@@ -37,28 +39,28 @@ subheadingText ="At Desertbyte, we specialize in crafting dynamic apps that rede
 <div className="py-5 service-5" style={{ background: "#f6e8d5" }}>
       <div className="container">
         <Fade direction="down" triggerOnce={true} duration={1500}>
-          <h2 className="text-center mb-4">Our Mobile Apps Solutions</h2>
+          <h2 className="text-center mb-4">{t('app_services.title')}</h2>
         </Fade>
         <div className="row justify-content-center">
           <ServiceSection
             imageSrc={custome_app}
-            linkText="Custom App Development"
+            linkText={t('app_services.custom_app')}
           />
           <ServiceSection
             imageSrc={app_uiux}
-            linkText="App UI/UX Design"
+            linkText={t('app_services.redesign_app')}
           />
           <ServiceSection
             imageSrc={app_ecommerce}
-            linkText="Ecommerce App Development"
+            linkText={t('app_services.ecommerce_app')}
           />
           <ServiceSection
             imageSrc={app_native}
-            linkText="Native App Development"
+            linkText={t('app_services.native_app')}
           />
           <ServiceSection
             imageSrc={app_maintenance}
-            linkText="App Maintenance & Support"
+            linkText={t('app_services.maintenance_app')}
           />
         </div>
       </div>
@@ -78,27 +80,27 @@ subheadingText ="At Desertbyte, we specialize in crafting dynamic apps that rede
 {/* Why need this service starts here */}
 <div className="py-5 service-5" style={{background:"#f6e8d5"}}>
       <div className="container">
-        <h2 className="text-center mb-4">Why You Need an App</h2>
+        <h2 className="text-center mb-4">{t('whyneed_app.title')}</h2>
         <div className="row justify-content-center">
           <WhyNeed
             icon={faThumbsUp}
             backgroundColor="#ffffff"
-            heading="Brand Loyalty"
+            heading={t('whyneed_app.brand_loyalty')}
           />
           <WhyNeed
             icon={faUsers}
             backgroundColor="#7dc456"
-            heading="Customer Engagement"
+            heading={t('whyneed_app.customer')}
           />
           <WhyNeed
             icon={faBarcode}
             backgroundColor="#ffffff"
-            heading="Streamline Operations"
+            heading={t('whyneed_app.stream')}
           />
           <WhyNeed
             icon={faGooglePlay}
             backgroundColor="#7dc456"
-            heading="Be on Google PlayStore/Appstore"
+            heading={t('whyneed_app.google')}
           />
         </div>
       </div>

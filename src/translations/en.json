@@ -1,0 +1,213 @@
+{
+    "navbar":{
+        "home":"Home",
+        "services":"Services",
+        "about":"About",
+        "contact":"Contact",
+        "get_quote":"Get a Quote",
+        "website_development": "Website Development",
+        "app_development": "Mobile App Development",
+        "digital_marketing": "Digital Marketing",
+        "branding_designing": "Branding & Designing",
+        "social_media_management": "Social Media Management"
+
+    },
+    
+    "home":{
+        "homeHeading":"Take Your Business To The Next Level We Realize What You Want!",
+        "call_us":"Call Us"
+    },
+
+    "services":{
+        "our_services":"Our Services",
+        "icon_w":"W",
+        "icon_m":"M",
+        "icon_d":"D",
+        "icon_b":"B",
+        "icon_s":"S",
+        "title_web":"Website Design & Development",
+        "title_app":"Mobile App Development",
+        "title_digital":"Digital Marketing",
+        "title_branding":"Branding & Designing",
+        "title_social":"Social Media Management",
+        "title_saticfaction":"100% Satisfaction",
+        "description_web":"You can rely on our amazing features, support and also our customer services.",
+        "description_app":"You can depend on our incredible features rundown and also our offerings.",
+        "description_digital":"You can count on our exceptional product range and top-notch customer support.",
+        "description_branding":"You can trust our outstanding team and our unwavering commitment to excellence.",
+        "description_social":"We can assured our unparalleled quality and our steadfast dedication to your success.",
+        "description_satisfaction":"Go further, faster with our comprehensive features and unmatched expertise.",
+        "view_detail":"View Details"
+    },
+
+    "about":{
+        "title":"Who Are We?",
+        "title_discription":"We help people to build incredible brands and superior products. Our perspective is to furnish outstanding captivating services.",
+        "title_sub":"We aim to help our customers shine online. We'll guide you in boosting your brand, expanding your global web presence, and building stronger connections with your audience.",
+        "versatile_brand":"Versatile Brand",
+        "digital_agency":"Digital Agency",
+        "versatile_brand_discription":"We are crafting a digital method that subsists life across all mediums.",
+        "digital_agency_discriptiopn":"We believe in innovation by merging primary with elaborate ideas.",
+        "why_choose_us":"Why Choose Us?",
+        "visionary_team":"Visionary Team",
+        "why_choose_us_discription":"With years of experience and deep industry knowledge, we have a proven track record of success and are pushing ourselves to stay ahead of the curve.",
+        "visionary_team_discription":"With a team of visionary engineers, developers, and creative minds, we embark on a journey to transform complex challenges into ingenious technological solutions."
+
+
+    },
+
+    "contact":{
+        "title":"Quick Contact",
+        "name":"Name",
+        "email":"Email Address",
+        "phone":"Phone",
+        "message":"Message",
+        "address":"Address",
+        "emails":"Email",
+        "submit":"Submit"
+
+    },
+
+    "footer":{
+        "title":"DESERTBYTE IT SOLUTION",
+        "sub_title":"We Realize What You Want!",
+        "useful_link":"USEFUL LINKS",
+        "contact":"Contact",
+        "address":"Alkhairiyat Doha Qatar",
+        "phone":"+974-1234567899809",
+        "copyright":"Copyright ©2024 All rights reserved by : "
+    },
+
+    "website":{
+        "homeHeading":"Boost Your Business's Online Visibility With Our Expert Web Service.",
+        "subHeading":"Desertbyte Crafts Captivating Websites for Qatar Clients, Prioritizing User-Friendliness and Reliability. Elevate Your Online Presence With Our Innovative Solutions Today."
+    },
+
+
+    "web_services":{
+        "title":"Our Web Solutions",
+        "new_web":"Brand New Websites",
+        "redesign_web":"Website Redesign",
+        "ecommerce_web":"eCommerce Websites - CMS",
+        "custome_web":"Custom Websites",
+        "maintenance_web":"Website Maintenance",
+        "landing_web":"Landing Web Pages",
+        "get_24":"For further inquiries kindly call us 24/7",
+        "whatsapp":"Whatsapp"
+
+    },
+
+    "whyneed_web":{
+        "title":"Why You Need an Website",
+        "look_professional":"Look Professional",
+        "customer":"Reach More Customers",
+        "trust":"Trust & Good Impression",
+        "google":"Be on Google"
+    },
+
+    
+    "app":{
+        "homeHeading":"Boost Your Online Presence with Mobile Apps, Aligning with the Preferences of Today's Users.",
+        "subHeading":"At Desertbyte, we specialize in crafting dynamic apps that redefine user experience. Let us turn your app dreams into digital reality and propel your business forward."
+    },
+
+
+    "app_services":{
+        "title":"Our Mobile Apps Solutions",
+        "custom_app":"Custom App Development",
+        "redesign_app":"App UI/UX Design",
+        "ecommerce_app":"Ecommerce App Development",
+        "native_app":"Native App Development",
+        "maintenance_app":"App Maintenance & Support"
+
+    },
+
+    "whyneed_app":{
+        "title":"Why You Need an Website",
+        "brand_loyalty":"Brand Loyalty",
+        "customer":"Customer Engagement",
+        "stream":"Streamline Operations",
+        "google":"Be on Google PlayStore/Appstore"
+    },
+
+
+
+    "digital":{
+        "homeHeading":"Improve Your Digital Marketing With Our Solutions, Making Your Online Presence Stronger.",
+        "subHeading":"At Desertbyte, we excel in revolutionizing digital marketing strategies that redefine audience engagement. Let our expertise transform your marketing vision into reality."
+    },
+
+
+    "digital_services":{
+        "title":"Our Digital Marketing Solutions",
+        "google_ad":"Google Search Advertising",
+        "shopping_ad":"Shopping Ads",
+        "display_ad":"Display Advertising",
+        "instagram_ad":"Instagram Advertising",
+        "facebook_ad":"Facebook Advertising",
+        "seo":"Search Engine Optimization (SEO)"
+
+    },
+
+    "whyneed_digital":{
+        "title":"Why You Need Digital Marketing",
+        "visibility":"Increase Online Visibility",
+        "audience":"Reach Targeted Audiences",
+        "brand":"Brand Trust",
+        "track":"Track and Measure Performance"
+    },
+
+    "branding":{
+        "homeHeading":"Enhance Your Design and Branding with Our Solutions, Create an Eye-Catching Brand Identity.",
+        "subHeading":"At Desertbyte, we're pioneers in crafting compelling brand stories and striking designs that leave a lasting impact. Let our innovative approach elevate your brand presence and set you apart from the crowd."
+    },
+
+
+    "branding_services":{
+        "title":"Our Branding & Designing Solutions",
+        "logo":"Logo Design",
+        "business_card":"Business Card Design",
+        "graphic":"Graphic Design",
+        "packaging":"Packaging Design",
+        "print":"Print Design",
+        "consulting":"Brand Strategy Consulting"
+
+    },
+
+    "whyneed_branding":{
+        "title":"Why You Need Branding & Designing",
+        "stand":"Stand Out",
+        "trust":"Build Trust",
+        "boost":"Boost Recognition",
+        "sales":"Increase Sales"
+    },
+
+
+    "social":{
+        "homeHeading":"Enhance Social Media with Our Solutions, Attracts Cutomers and Boosts Sales Effortlessly.",
+        "subHeading":"At Desertbyte, we specialize in crafting dynamic apps that redefine user experience. Let us turn your app dreams into digital reality and propel your business forward."
+    },
+
+
+    "social_services":{
+        "title":"Our Social Media Management Solutions",
+        "page":"Pages Management",
+        "content":"Content Writing",
+        "shooting":"Video & Photo shoot",
+        "professional":"Professional Design",
+        "reporting":"Performance Reporting",
+        "kpis":"Social Media Goals & KPIs"
+
+    },
+
+    "whyneed_social":{
+        "title":"Why You Need Social Media Management",
+        "brand":"Enhanced Brand Visibility",
+        "customer":"Improved Customer Engagement",
+        "content":"Effective Content Distribution",
+        "insight":"Data-Driven Insights"
+    }
+
+
+
+}

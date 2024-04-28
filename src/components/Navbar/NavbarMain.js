@@ -8,8 +8,12 @@ import Navbar from "react-bootstrap/Navbar";
 import NavDropdown from "react-bootstrap/NavDropdown";
 import "./NavbarMain.css";
 import logo from "../../assets/logo_victor.png";
+import { useTranslation } from 'react-i18next'; // Import useTranslation hook
+
+
 
 function NavbarMain() {
+  const { t, i18n } = useTranslation(); // Initialize useTranslation hook
   const [isScrolled, setIsScrolled] = useState(false);
   const [isCollapsed, setIsCollapsed] = useState(false); // State for collapse
 
@@ -39,6 +43,15 @@ function NavbarMain() {
       aboutSection.scrollIntoView({ behavior: 'smooth' });
     }
   };
+  const changeLanguage = () => {
+    const newLanguage = i18n.language === 'en' ? 'ar' : 'en';
+    i18n.changeLanguage(newLanguage); // Change language based on current language
+  };
+  useEffect(()=>{
+    document.body.dir=i18n.dir();
+  },[i18n,i18n.language])
+
+ 
 
   return (
     <Navbar expand="lg" className={isScrolled ? 'navbar-scroll fixed-top' : 'bg-transparent navbar-transparent navbar-brand2 fixed-top'} expanded={isCollapsed}>
@@ -53,29 +66,32 @@ function NavbarMain() {
         <Navbar.Toggle aria-controls="basic-navbar-nav" className="bg-light" onClick={() => setIsCollapsed(!isCollapsed)} />
         <Navbar.Collapse id="basic-navbar-nav" className="justify-content-center align-items-start custom-collapse" >
           <Nav className="d-flex align-items-center">
-            <Nav.Link as={Link} to="/home" className="text-white mx-4" style={{ fontWeight: "bold" }} onClick={() => { window.scrollTo({ top: 0, behavior: 'smooth' }); handleNavLinkClick(); }}>
-              Home
+            <Nav.Link as={Link} to="/" className="text-white mx-4" style={{ fontWeight: "bold" }} onClick={() => { window.scrollTo({ top: 0, behavior: 'smooth' }); handleNavLinkClick(); }}>
+            {t('navbar.home')}
             </Nav.Link>
             <NavDropdown
-              title="Services"
+              title={t('navbar.services')}
               id="basic-nav-dropdown"
               className="custom-dropdown"
             >
-              <NavDropdown.Item as={Link} to={'/website-development'} onClick={() => { window.scrollTo({ top: 0, behavior: 'smooth' }); handleNavLinkClick(); }}>Website Development</NavDropdown.Item>
-              <NavDropdown.Item as={Link} to={'/app-development'} onClick={() => { window.scrollTo({ top: 0, behavior: 'smooth' }); handleNavLinkClick(); }}>Mobile App Development</NavDropdown.Item>
-              <NavDropdown.Item as={Link} to={'/digital-marketing'} onClick={() => { window.scrollTo({ top: 0, behavior: 'smooth' }); handleNavLinkClick(); }}>Digital Marketing</NavDropdown.Item>
-              <NavDropdown.Item as={Link} to={'/branding-designing'} onClick={() => { window.scrollTo({ top: 0, behavior: 'smooth' }); handleNavLinkClick(); }}>Branding & Designing</NavDropdown.Item>
-              <NavDropdown.Item as={Link} to={'/social-media-management'} onClick={() => { window.scrollTo({ top: 0, behavior: 'smooth' }); handleNavLinkClick(); }}>Social Media Management</NavDropdown.Item>
+              <NavDropdown.Item as={Link} to={'/website-development'} onClick={() => { window.scrollTo({ top: 0, behavior: 'smooth' }); handleNavLinkClick(); }}>{t('navbar.website_development')}</NavDropdown.Item>
+              <NavDropdown.Item as={Link} to={'/app-development'} onClick={() => { window.scrollTo({ top: 0, behavior: 'smooth' }); handleNavLinkClick(); }}>{t('navbar.app_development')}</NavDropdown.Item>
+              <NavDropdown.Item as={Link} to={'/digital-marketing'} onClick={() => { window.scrollTo({ top: 0, behavior: 'smooth' }); handleNavLinkClick(); }}>{t('navbar.digital_marketing')}</NavDropdown.Item>
+              <NavDropdown.Item as={Link} to={'/branding-designing'} onClick={() => { window.scrollTo({ top: 0, behavior: 'smooth' }); handleNavLinkClick(); }}>{t('navbar.branding_designing')}</NavDropdown.Item>
+              <NavDropdown.Item as={Link} to={'/social-media-management'} onClick={() => { window.scrollTo({ top: 0, behavior: 'smooth' }); handleNavLinkClick(); }}>{t('navbar.social_media_management')}</NavDropdown.Item>
             </NavDropdown>
             <Nav.Link as={HashLink} to="/home#about" className="text-white mx-4" onClick={() => { scrollToAbout(); handleNavLinkClick(); }} style={{ fontWeight: "bold" }}>
-              About
+            {t('navbar.about')}
             </Nav.Link>
             <Nav.Link as={HashLink} to="/home#contact" className="text-white mx-4" style={{ fontWeight: "bold" }} onClick={handleNavLinkClick}>
-              Contact
+            {t('navbar.contact')}
             </Nav.Link>
             <HashLink to="/home#contact">
-              <button className="btn btn-green mx-4" style={{ fontWeight: "bold" }}>Get a Quote</button>
+              <button className="btn btn-green mx-4" style={{ fontWeight: "bold" }}onClick={handleNavLinkClick}>{t('navbar.get_quote')}</button>
             </HashLink>
+            <button className="btn btn-green my-2"style={{ fontWeight: "bold" }}onClick={()=>{changeLanguage();handleNavLinkClick();}}>
+              {i18n.language === 'en' ? 'العربية' : 'English'}
+            </button>
           </Nav>
         </Navbar.Collapse>
       </Container>

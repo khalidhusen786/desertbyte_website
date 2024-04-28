@@ -1,24 +1,52 @@
 import React,{useState} from "react";
 import './Contact.css'
 import 'bootstrap/dist/css/bootstrap.min.css';
-import { Container, Row, Col } from 'react-bootstrap';
-
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
-import { faPhone, faEnvelope, faMapMarkerAlt } from '@fortawesome/free-solid-svg-icons';
 import { faFacebookF, faInstagram, faLinkedinIn, faWhatsapp } from '@fortawesome/free-brands-svg-icons';
 import { Fade } from "react-awesome-reveal";
-import DatePicker from 'react-datepicker';
-import 'react-datepicker/dist/react-datepicker.css';
-import TimePicker from 'react-time-picker';
-import 'react-time-picker/dist/TimePicker.css';
-import email_icon from '../../assets/contact/email_icon.png'
+import { useTranslation } from 'react-i18next';
+import emailjs from "emailjs-com";
+import { ToastContainer, toast } from 'react-toastify';
+import 'react-toastify/dist/ReactToastify.css';
+
+
 
 const Contact=()=>{
-  const [selectedDate, setSelectedDate] = useState(null);
-  const [selectedTime, setSelectedTime] = useState('12:00');
+  const [isMessageSent, setIsMessageSent] = useState(false);
+   // for sending email through emailjs 
+   // Function to handle form submission
+  const handleSubmit = (e) => {
+    e.preventDefault(); // Prevent default form submission behavior
 
+    // Retrieve form field values
+    const name = e.target.elements.name.value;
+    const email = e.target.elements.email.value;
+    const phone = e.target.elements.phone.value;
+    const message = e.target.elements.message.value;
 
+    // Send email using EmailJS
+    emailjs.sendForm('service_hf5j4hv', 'template_8xf63i9', e.target, 'tdJSEvsdxeR7u2390')
+      .then((result) => {
+        console.log(result.text);
+        setIsMessageSent(true);
+        toast.success('Your message has been sent successfully! We will contact you shortly.Thank You.Team DesertByte', {
+          position: "top-center",
+          autoClose: 4000 // Display for 4 seconds
+        });
+      }, (error) => {
+        console.log(error.text);
+        toast.error('Oops! Something went wrong. Please try again later.', {
+          position: "top-center",
+          autoClose: 4000 // Display for 4 seconds
+        });
+      });
+
+    // Clear the form after submission (optional)
+    e.target.reset();
+  };
+  const { t } = useTranslation();
     return(
+      
         <div className="contact3 py-5" id="contact" style={{overflowX:"hidden"}}>
       <div className="row">
         <div className="conatct_container">
@@ -35,32 +63,32 @@ const Contact=()=>{
             <Fade direction="up" triggerOnce={true} duration={1500}>
               <div className="contact-box ml-3  ">
                 {/* Adjusted column width */}
-                <h1 className="font-weight-light mt-2">Quick Contact</h1>
-                <form className="mt-4">
+                <h1 className="font-weight-light mt-2">{t('contact.title')}</h1>
+                <form className="mt-4" onSubmit={handleSubmit}>
                   <div className="row">
                     <div className="col-lg-11">
                       <div className="form-group mt-2">
-                        <input className="form-control" type="text" placeholder="Name" />
+                        <input className="form-control" type="text" name="name" placeholder={t('contact.name')} required/>
                       </div>
                     </div>
                     <div className="col-lg-11">
                       <div className="form-group mt-2">
-                        <input className="form-control" type="email" placeholder="Email Address" />
+                        <input className="form-control" type="email" name="email" placeholder={t('contact.email')} required />
                       </div>
                     </div>
                     <div className="col-lg-11">
                       <div className="form-group mt-2">
-                        <input className="form-control" type="text" placeholder="Phone" />
+                        <input className="form-control" type="text" name="phone" placeholder={t('contact.phone')} required/>
                       </div>
                     </div>
 
                     <div className="col-lg-11">
                       <div className="form-group mt-2">
-                        <textarea className="form-control" rows="3" placeholder="Message"></textarea>
+                        <textarea className="form-control" rows="3" name="message" placeholder={t('contact.message')}></textarea>
                       </div>
                     </div>
                     <div className="col-lg-11">
-                      <button type="submit" className="btn btn-danger-gradiant mt-3 text-white border-0 px-3 py-2"><span> SUBMIT</span></button>
+                      <button type="submit" className="btn btn-danger-gradiant mt-3 text-white border-0 px-3 py-2"><span> {t('contact.submit')}</span></button>
                     </div>
                   </div>
                 </form>
@@ -77,8 +105,8 @@ const Contact=()=>{
                         <img src="https://www.wrappixel.com/demos/ui-kit/wrapkit/assets/images/contact/icon1.png" alt="Address" style={{width:"40px", height:"40px"}} />
                       </div>
                       <div className="">
-                        <h6 className="font-weight-medium">Address</h6>
-                        <p className="" style={{marginLeft:"1rem"}}>Al Khairat Qatar</p>
+                        <h6 className="font-weight-medium">{t('contact.address')}</h6>
+                        <p className="" style={{marginLeft:"1rem"}}>{t('footer.address')}</p>
                       </div>
                     </div>
                     </Fade>
@@ -90,7 +118,7 @@ const Contact=()=>{
                         <img src="https://www.wrappixel.com/demos/ui-kit/wrapkit/assets/images/contact/icon2.png" alt="Phone" style={{width:"40px", height:"40px"}} />
                       </div>
                       <div className="">
-                        <h6 className="font-weight-medium">Phone</h6>
+                        <h6 className="font-weight-medium">{t('contact.phone')}</h6>
     
                         <p className=""style={{marginLeft:"1rem"}}>251 546 9442
                           <br /> 630 446 8851</p>
@@ -105,7 +133,7 @@ const Contact=()=>{
                         <img src="https://www.wrappixel.com/demos/ui-kit/wrapkit/assets/images/contact/icon3.png" alt="Email" style={{width:"40px", height:"40px"}} />
                       </div>
                       <div className="">
-                        <h6 className="font-weight-medium">Email</h6>
+                        <h6 className="font-weight-medium">{t('contact.emails')}</h6>
                         <p className="" style={{marginLeft:"1rem"}}>
                           info@wrappixel.com
                           <br /> 123@wrappixel.com
@@ -130,6 +158,7 @@ const Contact=()=>{
       
       </div>
       </Fade>
+      <ToastContainer />
     </div>
     )
 }
