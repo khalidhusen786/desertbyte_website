@@ -10,7 +10,7 @@ function ServiceSection({imageSrc, linkText }) {
         </Fade>
         <div className="card-body">
           <Fade direction="up" triggerOnce={true} duration={1500}>
-            <h6 className="font-weight-medium text-white">
+            <h6 className="text-white" style={{fontWeight:"bold"}}>
                 {linkText}
             </h6>
           </Fade>

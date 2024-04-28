@@ -35,7 +35,7 @@ const WebsiteServiceDetails=()=>{
 <div className="py-5 service-5" style={{ background: "#f6e8d5" }}>
         <div className="container">
           <Fade direction="down" triggerOnce={true} duration={1500}>
-            <h2 className="text-center mb-4 text-dark">{t('web_services.title')}</h2>
+            <h2 className="text-center mb-4 text-dark" style={{fontWeight:"bold"}}>{t('web_services.title')}</h2>
           </Fade>
           <div className="row justify-content-center">
             <ServiceSection
@@ -74,7 +74,7 @@ const WebsiteServiceDetails=()=>{
 {/* Why we need this services starts here */}
       <div className="py-5 service-5" style={{background:"#f6e8d5"}}>
       <div className="container">
-        <h2 className="text-center mb-4">{t('whyneed_web.title')}</h2>
+        <h2 className="text-center mb-4" style={{fontWeight:"bold"}}>{t('whyneed_web.title')}</h2>
         <div className="row justify-content-center">
           <WhyNeed
             icon={faBriefcase}

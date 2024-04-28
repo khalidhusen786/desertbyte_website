@@ -89,18 +89,20 @@
     font-weight: bold;
   }
 
-  .custom-dropdown .dropdown-toggle :hover{
-    color: #ecd1aa;
+  .custom-dropdown .dropdown-toggle:hover{
+    color: #ecd1aa !important;;
   }
 
-
+.custome-color:hover{
+  background: #ecd1aa;
+}
 
   .mybutton{
-    color: white;
+    color: white !important;
   }
 
 
   .mybutton:hover{
-    color:#ecd1aa;
+    color:#ecd1aa !important;
   
   }

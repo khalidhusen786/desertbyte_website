@@ -1,7 +1,7 @@
 import React from 'react';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { Fade } from "react-awesome-reveal";
-function WhyNeed ({ icon, backgroundColor, heading, linkText }) {
+function WhyNeed ({ icon, backgroundColor, heading}) {
     return (
       <div className="col-md-3 col-9 wrap-service5-box mb-4 d-flex justify-content-center">
         <Fade direction="up" triggerOnce={true} duration={1500}>
@@ -9,7 +9,7 @@ function WhyNeed ({ icon, backgroundColor, heading, linkText }) {
             <div style={{ textAlign: 'center' }}>
               <FontAwesomeIcon icon={icon} size="5x" style={{ marginBottom: '10px', color: backgroundColor === "#7dc456" ? "white" : "inherit" }} />
               <div className="card-body">
-                <h6 className="font-weight-medium">
+                <h6 className="" style={{fontWeight:"bold"}}>
                   <a href="javascript:void(0)" className="linking" style={{ color: backgroundColor === "#7dc456" ? "white" : "inherit" }}>
                     {heading}
                   </a>

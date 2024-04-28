@@ -32,7 +32,7 @@ subheadingText ={t('social.subHeading')}
 <div className="py-5 service-5" style={{background:"#f6e8d5"}}>
       <div className="container">
         <Fade direction="down" triggerOnce={true} duration={1500}>
-          <h2 className="text-center mb-4">{t('social_services.title')}</h2>
+          <h2 className="text-center mb-4" style={{fontWeight:"bold"}}>{t('social_services.title')}</h2>
         </Fade>
         <div className="row justify-content-center">
           <ServiceSection
@@ -72,7 +72,7 @@ subheadingText ={t('social.subHeading')}
 {/*  why we need this services  section starts here */}
 <div className="py-5 service-5" style={{background:"#f6e8d5"}}>
       <div className="container">
-        <h2 className="text-center mb-4">{t('whyneed_social.title')}</h2>
+        <h2 className="text-center mb-4" style={{fontWeight:"bold"}}>{t('whyneed_social.title')}</h2>
         <div className="row justify-content-center">
           <WhyNeed
             icon={faEye}

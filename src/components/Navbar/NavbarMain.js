@@ -47,6 +47,8 @@ function NavbarMain() {
     const newLanguage = i18n.language === 'en' ? 'ar' : 'en';
     i18n.changeLanguage(newLanguage); // Change language based on current language
   };
+
+  // to move the content from left to write for the arabic language
   // useEffect(()=>{
   //   document.body.dir=i18n.dir();
   // },[i18n,i18n.language])
@@ -77,13 +79,13 @@ function NavbarMain() {
               id="basic-nav-dropdown"
               className="custom-dropdown"
             >
-              <NavDropdown.Item as={Link} to={'/website-development'} onClick={() => { window.scrollTo({ top: 0, behavior: 'smooth' }); handleNavLinkClick(); }} className="">{t('navbar.website_development')}</NavDropdown.Item>
-              <NavDropdown.Item as={Link} to={'/app-development'} onClick={() => { window.scrollTo({ top: 0, behavior: 'smooth' }); handleNavLinkClick(); }}>{t('navbar.app_development')}</NavDropdown.Item>
-              <NavDropdown.Item as={Link} to={'/digital-marketing'} onClick={() => { window.scrollTo({ top: 0, behavior: 'smooth' }); handleNavLinkClick(); }}>{t('navbar.digital_marketing')}</NavDropdown.Item>
-              <NavDropdown.Item as={Link} to={'/branding-designing'} onClick={() => { window.scrollTo({ top: 0, behavior: 'smooth' }); handleNavLinkClick(); }}>{t('navbar.branding_designing')}</NavDropdown.Item>
-              <NavDropdown.Item as={Link} to={'/social-media-management'} onClick={() => { window.scrollTo({ top: 0, behavior: 'smooth' }); handleNavLinkClick(); }}>{t('navbar.social_media_management')}</NavDropdown.Item>
+              <NavDropdown.Item as={Link} to={'/website-development'} onClick={() => { window.scrollTo({ top: 0, behavior: 'smooth' }); handleNavLinkClick(); }} className="custome-color">{t('navbar.website_development')}</NavDropdown.Item>
+              <NavDropdown.Item as={Link} to={'/app-development'} onClick={() => { window.scrollTo({ top: 0, behavior: 'smooth' }); handleNavLinkClick(); }} className="custome-color">{t('navbar.app_development')}</NavDropdown.Item>
+              <NavDropdown.Item as={Link} to={'/digital-marketing'} onClick={() => { window.scrollTo({ top: 0, behavior: 'smooth' }); handleNavLinkClick(); }} className="custome-color">{t('navbar.digital_marketing')}</NavDropdown.Item>
+              <NavDropdown.Item as={Link} to={'/branding-designing'} onClick={() => { window.scrollTo({ top: 0, behavior: 'smooth' }); handleNavLinkClick(); }} className="custome-color">{t('navbar.branding_designing')}</NavDropdown.Item>
+              <NavDropdown.Item as={Link} to={'/social-media-management'} onClick={() => { window.scrollTo({ top: 0, behavior: 'smooth' }); handleNavLinkClick(); }} className="custome-color">{t('navbar.social_media_management')}</NavDropdown.Item>
             </NavDropdown>
-            <Nav.Link as={HashLink} to="/home#about" className="mybutton mx-4" onClick={() => { scrollToAbout(); handleNavLinkClick(); }} style={{ fontWeight: "bold" }}>
+            <Nav.Link as={HashLink} to="/home#about" className="mybutton mx-4" style={{ fontWeight: "bold" }} onClick={handleNavLinkClick} >
             {t('navbar.about')}
             </Nav.Link>
             <Nav.Link as={HashLink} to="/home#contact" className="mybutton mx-4" style={{ fontWeight: "bold" }} onClick={handleNavLinkClick}>
