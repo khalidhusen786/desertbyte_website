@@ -12,7 +12,7 @@ const HomeServiceSection = ({ icon, title, description, linkTo }) => {
           <Fade direction="up" triggerOnce={true} duration={1500}>
             {/* <div className="mr-4 mb-2 main-text icon-size">{icon}</div> */}
             <div className="">
-              <h6 className="font-weight-medium text-white">
+              <h6 className="font-weight-bold font-weight-medium text-white">
                 {title}
               </h6>
               <p className="mt-3 text-white">{description}</p>

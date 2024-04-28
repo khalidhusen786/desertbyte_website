@@ -88,3 +88,19 @@
     color: rgb(244, 244, 244) !important;
     font-weight: bold;
   }
+
+  .custom-dropdown .dropdown-toggle :hover{
+    color: #ecd1aa;
+  }
+
+
+
+  .mybutton{
+    color: white;
+  }
+
+
+  .mybutton:hover{
+    color:#ecd1aa;
+  
+  }

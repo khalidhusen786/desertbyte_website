@@ -120,7 +120,7 @@ const Contact=()=>{
                       <div className="">
                         <h6 className="font-weight-medium">{t('contact.phone')}</h6>
     
-                        <p className=""style={{marginLeft:"1rem"}}>+974-70165182
+                        <p className=""style={{marginLeft:"1rem"}}>+974 70165182
                         </p>
                       </div>
                     </div>
