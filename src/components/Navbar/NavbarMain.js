@@ -47,9 +47,9 @@ function NavbarMain() {
     const newLanguage = i18n.language === 'en' ? 'ar' : 'en';
     i18n.changeLanguage(newLanguage); // Change language based on current language
   };
-  useEffect(()=>{
-    document.body.dir=i18n.dir();
-  },[i18n,i18n.language])
+  // useEffect(()=>{
+  //   document.body.dir=i18n.dir();
+  // },[i18n,i18n.language])
 
  
 

@@ -32,20 +32,27 @@ const Footer=()=>{
           <a href="#contact" className="text-white" style={{ textDecoration: "none" }}>{t('navbar.contact')}</a>
         </p>
       </div>
-      <div className="col-md-4 col-lg-3 col-xl-3 mx-auto mt-3">
-        <h5 className="text-uppercase mb-4 font-weight-bold text-warning">{t('footer.contacts')}</h5>
-        <p>
-  <FontAwesomeIcon icon={faHome} style={{ marginRight: '0.5em' }} />
-  {t('footer.address')}
-</p>
-<p>
-  <FontAwesomeIcon icon={faEnvelope} style={{ marginRight: '0.5em' }} />
-  admin@desertbyte.qa
-</p>
-<p>
-  <FontAwesomeIcon icon={faPhone} style={{ marginRight: '0.5em' }} />
-  {t('footer.phone')}
-</p>
+      <div className="col-md-4 col-lg-3 col-xl-3 mx-auto mt-3 d-flex flex-column align-items-center justify-content-center">
+        <h5 className="text-uppercase mb-4 font-weight-bold text-warning text-center">{t('footer.contact')}</h5>
+        <div className="d-flex align-items-center">
+        <div style={{ display: 'flex', alignItems: 'center',flexDirection:"column"}}>
+          <div style={{ display: 'flex', alignItems: 'center'}}>
+        <FontAwesomeIcon icon={faHome} className="mb-3" /><p className="mx-2">{t('footer.address')}</p></div>
+        <div style={{ display: 'flex', alignItems: 'center',marginRight:"0.4rem"}}>
+        <FontAwesomeIcon icon={faEnvelope} className="mb-3" /> <p className="mx-1">sales@desertbyte.qa<br/>support@desertbyte.qa</p></div>
+        <div style={{ display: 'flex', alignItems: 'center',marginRight:"3.5rem"}}>
+        <FontAwesomeIcon icon={faPhone} className="mb-3" /> <p className="mx-2">+97470165182</p>
+        </div>
+            
+        </div>
+        <div className="d-flex flex-column align-items-center">
+           
+        
+       
+       
+        </div>
+    </div>
+
 
       </div>
       <hr className="mb-4" />

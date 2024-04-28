@@ -10,7 +10,7 @@ const HomeServiceSection = ({ icon, title, description, linkTo }) => {
       <div className="card card-shadow border-0 mb-4" style={{background:"#001f3d"}}>
         <div className="card-body d-flex">
           <Fade direction="up" triggerOnce={true} duration={1500}>
-            <div className="mr-4 mb-2 main-text icon-size">{icon}</div>
+            {/* <div className="mr-4 mb-2 main-text icon-size">{icon}</div> */}
             <div className="">
               <h6 className="font-weight-medium text-white">
                 {title}

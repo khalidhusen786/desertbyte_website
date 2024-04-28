@@ -32,7 +32,7 @@ function CustomHeader({ backgroundSource, headingText, subheadingText,sub_image 
                 <Fade direction="up" triggerOnce={true} duration={1500}>
                   <div>
                   <HashLink to="/home#contact"><button className="btn btn-green mx-0">{t("navbar.get_quote")}</button></HashLink>
-                  <a href="tel:+123456789"><button className="btn btn-green mx-4 my-2">
+                  <a href="tel:+97470165182"><button className="btn btn-green mx-4 my-2">
                   {t('home.call_us')}
                 </button>
                 </a>

@@ -120,8 +120,8 @@ const Contact=()=>{
                       <div className="">
                         <h6 className="font-weight-medium">{t('contact.phone')}</h6>
     
-                        <p className=""style={{marginLeft:"1rem"}}>251 546 9442
-                          <br /> 630 446 8851</p>
+                        <p className=""style={{marginLeft:"1rem"}}>+974-70165182
+                        </p>
                       </div>
                     </div>
                     </Fade>
@@ -135,8 +135,8 @@ const Contact=()=>{
                       <div className="">
                         <h6 className="font-weight-medium">{t('contact.emails')}</h6>
                         <p className="" style={{marginLeft:"1rem"}}>
-                          info@wrappixel.com
-                          <br /> 123@wrappixel.com
+                        sales@desertbyte.qa
+                          <br /> support@desertbyte.qa
                         </p>
                       </div>
                     </div>
@@ -154,7 +154,7 @@ const Contact=()=>{
     <a href="https://www.facebook.com/profile.php?id=61558314994594&mibextid=ZbWKwL" target="_blank" rel="noopener noreferrer"> <button className="btn facebook" style={{ backgroundColor: '#1877F2', color:"white" }}><FontAwesomeIcon icon={faFacebookF} /></button></a>
     <a href="https://www.instagram.com/desertbyteqa?igsh=MXQ0eTJxeGk3NmN3Zw==" target="_blank" rel="noopener noreferrer"><button className="btn instagram" style={{ backgroundColor:"#f2849c" , color:"white" }}><FontAwesomeIcon icon={faInstagram} /></button></a>
     <a href="https://wa.me/123456789" target="_blank" rel="noopener noreferrer" style={{ display: 'inline-block' }}> <button className="btn linkedin" style={{ backgroundColor: '#1DA1F2' , color:"white"}}><FontAwesomeIcon icon={faLinkedinIn} /></button></a>
-    <a href="https://wa.me/123456789" target="_blank" rel="noopener noreferrer" style={{ display: 'inline-block' }}><button className="btn whatsapp" style={{ backgroundColor: '#25d366' , color:"white"}}><FontAwesomeIcon icon={faWhatsapp} /></button></a>
+    <a href="https://wa.me/+97470165182" target="_blank" rel="noopener noreferrer" style={{ display: 'inline-block' }}><button className="btn whatsapp" style={{ backgroundColor: '#25d366' , color:"white"}}><FontAwesomeIcon icon={faWhatsapp} /></button></a>
       
       </div>
       </Fade>
