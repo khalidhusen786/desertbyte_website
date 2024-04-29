@@ -29,7 +29,10 @@ const Contact=()=>{
       .then((result) => {
         console.log(result.text);
         setIsMessageSent(true);
-        toast.success('Your message has been sent successfully! We will contact you shortly.Thank You.Team DesertByte', {
+        toast.success(<div>
+          Your message has been sent successfully!<br />
+          We will contact you shortly.
+        </div>, {
           position: "top-center",
           autoClose: 4000 // Display for 4 seconds
         });
