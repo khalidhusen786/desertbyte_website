@@ -52,12 +52,7 @@ const Footer=()=>{
         </div>
             
         </div>
-        <div className="d-flex flex-column align-items-center">
-           
-        
-       
-       
-        </div>
+
     </div>
 
 
@@ -68,9 +63,8 @@ const Footer=()=>{
   <div className="col-md-7 col-lg-8">
     <p>
     {t('footer.copyright')}
-      <a href="#" style={{ textDecoration: "none" }}>
+      
         <strong className="text-warning"> {t('footer.title')}</strong>
-      </a>
     </p>
   </div>
   <div className="col-md-5 col-lg-4">

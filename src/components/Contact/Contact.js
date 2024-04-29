@@ -18,11 +18,6 @@ const Contact=()=>{
   const handleSubmit = (e) => {
     e.preventDefault(); // Prevent default form submission behavior
 
-    // Retrieve form field values
-    const name = e.target.elements.name.value;
-    const email = e.target.elements.email.value;
-    const phone = e.target.elements.phone.value;
-    const message = e.target.elements.message.value;
 
     // Send email using EmailJS
     emailjs.sendForm('service_hf5j4hv', 'template_8xf63i9', e.target, 'tdJSEvsdxeR7u2390')
