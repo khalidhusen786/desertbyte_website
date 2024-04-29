@@ -16,7 +16,7 @@ const GetQuoteSection = () => {
             <p className="text-center text-white mb-4">{t('web_services.get_24')}</p>
             <div className="d-flex justify-content-center">
               <HashLink to="/home#contact"><button className="btn btn-green mx-2">{t('navbar.get_quote')}</button></HashLink>
-              <a href="tel:+123456789"> <button className="btn btn-green mx-2">{t('home.call_us')}</button></a>
+              <a href="tel:+97470165182"> <button className="btn btn-green mx-2">{t('home.call_us')}</button></a>
               <a href="https://wa.me/+97470165182" target="_blank" rel="noopener noreferrer"><button className="btn btn-green mx-2"><FontAwesomeIcon icon={faWhatsapp} /> {t('web_services.whatsapp')}</button></a>
             </div>
           </div>

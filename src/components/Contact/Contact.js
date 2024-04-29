@@ -2,7 +2,7 @@ import React,{useState} from "react";
 import './Contact.css'
 import 'bootstrap/dist/css/bootstrap.min.css';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
-import { faFacebookF, faInstagram, faLinkedinIn, faWhatsapp } from '@fortawesome/free-brands-svg-icons';
+import { faFacebookF, faInstagram, faLinkedinIn, faWhatsapp,faTwitter } from '@fortawesome/free-brands-svg-icons';
 import { Fade } from "react-awesome-reveal";
 import { useTranslation } from 'react-i18next';
 import emailjs from "emailjs-com";
@@ -155,8 +155,9 @@ const Contact=()=>{
     <div className="social-btns">
     
     <a href="https://www.facebook.com/profile.php?id=61558314994594&mibextid=ZbWKwL" target="_blank" rel="noopener noreferrer"> <button className="btn facebook" style={{ backgroundColor: '#1877F2', color:"white" }}><FontAwesomeIcon icon={faFacebookF} /></button></a>
+    <a href="https://twitter.com/desertbyteqa" target="_blank" rel="noopener noreferrer" style={{ display: 'inline-block' }}> <button className="btn twitter" style={{ backgroundColor: '#1DA1F2', color:"white" }}><FontAwesomeIcon icon={faTwitter} /></button></a>
     <a href="https://www.instagram.com/desertbyteqa?igsh=MXQ0eTJxeGk3NmN3Zw==" target="_blank" rel="noopener noreferrer"><button className="btn instagram" style={{ backgroundColor:"#f2849c" , color:"white" }}><FontAwesomeIcon icon={faInstagram} /></button></a>
-    <a href="https://wa.me/123456789" target="_blank" rel="noopener noreferrer" style={{ display: 'inline-block' }}> <button className="btn linkedin" style={{ backgroundColor: '#1DA1F2' , color:"white"}}><FontAwesomeIcon icon={faLinkedinIn} /></button></a>
+    <a href="https://www.linkedin.com/company/desertbyte/" target="_blank" rel="noopener noreferrer" style={{ display: 'inline-block' }}> <button className="btn linkedin" style={{ backgroundColor: '#1DA1F2' , color:"white"}}><FontAwesomeIcon icon={faLinkedinIn} /></button></a>
     <a href="https://wa.me/+97470165182" target="_blank" rel="noopener noreferrer" style={{ display: 'inline-block' }}><button className="btn whatsapp" style={{ backgroundColor: '#25d366' , color:"white"}}><FontAwesomeIcon icon={faWhatsapp} /></button></a>
       
       </div>

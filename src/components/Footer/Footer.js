@@ -83,7 +83,7 @@ const Footer=()=>{
           </a>
         </li>
         <li className="list-inline-item">
-          <a href="#" className="btn-floating btn-sm text-white" style={{ fontSize: '23px' }}>
+          <a href="https://twitter.com/desertbyteqa" target="_blank" rel="noopener noreferrer" className="btn-floating btn-sm text-white" style={{ fontSize: '23px' }}>
             <FontAwesomeIcon icon={faTwitter} />
           </a>
         </li>
@@ -93,7 +93,7 @@ const Footer=()=>{
           </a>
         </li>
         <li className="list-inline-item">
-          <a href="#" className="btn-floating btn-sm text-white" style={{ fontSize: '23px' }}>
+          <a href="https://www.linkedin.com/company/desertbyte/" target="_blank" rel="noopener noreferrer" className="btn-floating btn-sm text-white" style={{ fontSize: '23px' }}>
             <FontAwesomeIcon icon={faLinkedin} />
           </a>
         </li>
