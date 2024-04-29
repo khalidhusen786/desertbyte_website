@@ -45,9 +45,9 @@ const Footer=()=>{
         <div style={{ display: 'flex', alignItems: 'center',flexDirection:"column"}}>
           <div style={{ display: 'flex', alignItems: 'center'}}>
         <FontAwesomeIcon icon={faHome} className="mb-3" /><p className="mx-2">{t('footer.address')}</p></div>
-        <div style={{ display: 'flex', alignItems: 'center',marginRight:"0.4rem"}}>
+        <div style={{ display: 'flex', alignItems: 'center',marginRight:"1.6rem"}}>
         <FontAwesomeIcon icon={faEnvelope} className="mb-3" /> <p className="mx-1">sales@desertbyte.qa<br/>support@desertbyte.qa</p></div>
-        <div style={{ display: 'flex', alignItems: 'center',marginRight:"3.5rem"}}>
+        <div style={{ display: 'flex', alignItems: 'center',marginRight:"4.2rem"}}>
         <FontAwesomeIcon icon={faPhone} className="mb-3" /> <p className="mx-2">+974 70165182</p>
         </div>
             
