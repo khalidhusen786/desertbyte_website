@@ -36,13 +36,6 @@ function NavbarMain() {
   const handleNavLinkClick = () => {
     setIsCollapsed(false); // Collapse the Navbar after clicking on a link
   };
-
-  const scrollToAbout = () => {
-    const aboutSection = document.getElementById('about');
-    if (aboutSection) {
-      aboutSection.scrollIntoView({ behavior: 'smooth' });
-    }
-  };
   const changeLanguage = () => {
     const newLanguage = i18n.language === 'en' ? 'ar' : 'en';
     i18n.changeLanguage(newLanguage); // Change language based on current language

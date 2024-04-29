@@ -1,10 +1,13 @@
 import React from "react";
 import 'bootstrap/dist/css/bootstrap.min.css';
+import { Link } from 'react-router-dom';
+import { HashLink } from 'react-router-hash-link';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faHome, faEnvelope, faPhone } from '@fortawesome/free-solid-svg-icons';
 import { faFacebook, faTwitter, faInstagram, faLinkedin } from '@fortawesome/free-brands-svg-icons';
 import { Fade } from "react-awesome-reveal";
 import { useTranslation } from 'react-i18next';
+
 
 const Footer=()=>{
   const { t } = useTranslation();
@@ -20,16 +23,20 @@ const Footer=()=>{
       <div className="col-md-2 col-lg-2 col-xl-2 mx-auto mt-3">
         <h5 className="text-uppercase mb-4 font-weight-bold text-warning">{t('footer.useful_link')}</h5>
         <p>
-          <a href="#home" className="text-white" style={{ textDecoration: "none" }}>{t('navbar.home')}</a>
+        <Link to="/" className="text-white" style={{ textDecoration: "none" }} onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })} >
+        {t('navbar.home')}
+      </Link>
         </p>
         <p>
-          <a href="#about" className="text-white" style={{ textDecoration: "none" }}>{t('navbar.about')}</a>
+        <HashLink to="/home#about" className="text-white" style={{ textDecoration: "none" }}>
+        {t('navbar.about')}
+        </HashLink>
         </p>
         <p>
-          <a href="#services" className="text-white" style={{ textDecoration: "none" }}>{t('navbar.services')}</a>
+        <HashLink to="/home#services" className="text-white" style={{ textDecoration: "none" }}>{t('navbar.services')}</HashLink>
         </p>
         <p>
-          <a href="#contact" className="text-white" style={{ textDecoration: "none" }}>{t('navbar.contact')}</a>
+        <HashLink to="/home#contact" className="text-white" style={{ textDecoration: "none" }}>{t('navbar.contact')}</HashLink>
         </p>
       </div>
       <div className="col-md-4 col-lg-3 col-xl-3 mx-auto mt-3 d-flex flex-column align-items-center justify-content-center">
