@@ -72,8 +72,11 @@
         "title":"DESERTBYTE IT SOLUTION",
         "sub_title":"We Realize What You Want!",
         "useful_link":"USEFUL LINKS",
+        "user_aggrement":"User Agreements",
+        "privacy_policy":"Privacy Policy",
+        "term_condition":"Terms & Conditions",
         "contact":"Contact",
-        "address":"Al kharaitiyat, Doha, Qatar",
+        "address":"Building 45, 2nd Floor, St 445, Zone 71, Al Kharaitiyat, Doha, Qatar",
         "phone":"+974-1234567899809",
         "copyright":"Copyright ©2024 All rights reserved by : "
     },
@@ -206,8 +209,138 @@
         "customer":"Improved Customer Engagement",
         "content":"Effective Content Distribution",
         "insight":"Data-Driven Insights"
-    }
+    },
+
+    "sections":[
+        {
+        "title":"Overview",
+        "content":"In DesertByte, We respect the trust that our clients placed in us while using our websites, digital products, apps, tools and other services we provide both online and offline. This is why we tailored our privacy policy to help you understand everything related to the information we collect, why we collect it and what we do with it. We hope you read the document thoroughly and carefully. Kindly take time to read our privacy policy and if you have any questions contact us directly."
+        },
+
+       {
+        "title":"Information We Collect",
+        "content":"The information and personal data we collect are used to provide you better-customized services. We use this information to know your needs better and shape our products accordingly. It also helps us initiate more meaningful conversations during your website visit. We collect information in two different ways:"
+       },
+
+       {
+       
+        "title":"Information You Give to Us",
+        "content":"The information you provide us depends on the service you request and what you choose to provide. The types of information we collect directly from you may include, without limitation: Name, current city of location, telephone number and email address. By agreeing to our privacy policy terms, you commit to providing us with updated, complete and accurate information necessary for providing our services. You may provide us with this information through:\\n* Using our online ordering forms.\\n* Live chat and contact us form.\\n* Customer care emails and numbers.\\n* Event registration form or any other type of forms.\\n* Requests for customer support and technical assistance.\\n* Your communications and dealings with us.\\n* Other information collection methods."
+       },
+
+       {
+
+        "title":"Information We Collect Automatically:",
+         "content":"We collect other information about your interaction with the website through cookies and other third parties. This information varies starting from your referral to our website, links you clicked, and how much time you spent surfing our website."
+       },
+
+       {
+
+         "title":"Cookies & Similar Technologies",
+         "content":"Cookies are small text files that the website sends to your device (Computer, Tablet, Mobile) when you visit our website for the first time. And when you visit the website again, the server retrieves the cookie to help you operate more efficiently because it remembers things such as login, language, font size, and other display preferences so you don’t have to enter them every time."
+       },
+       {
+         
+         "title":"Types of Cookies We Use",
+         "content":"* First party cookies\\n* Analytics cookies\\n* Third party cookies"
+        
+       },
+
+       {
+        
+         "title":"Information Our Cookies Collect",
+         "content":"Our cookies will only collect and store the unique ID of a user as long as he’s logged in. This serves the purpose of enhancing the experience of the user throughout our website, www.desertbyte.qa only. It essentially falls under the category of First-Party, Necessary & Performance cookies to provide a better experience for users while applying for our services, for example."
+       },
+        
+       {
+         "title":"Why and How We Are Using Cookies",
+         "content":"Cookies help us maintain a high website performance and functionality which enhances our visitors’ experience. They are only used for the stated purposes in the privacy statement and are never traded or discolored for other third parties unless this is a required step for our processes."
+       },
+
+       {
+        
+         "title":"Cookies Lifetime",
+         "content":"A cookie lifetime is 24 hours. On our website, we use two different types of cookies. Session cookies that will only stay on your device until you stop browsing and persistent cookies stay on your computer or mobile device until they expire or are deleted."
+       },
+
+       {
+         
+         "title":"Cookies and Security",
+         "content":"Cookies are not viruses, they are plain-text files that are completely safe and impose no threats on security as they can only be used to store information. It can not be self-executed or self- replicated. In DesertByte, we use cookies as a website memory to recognize our visitors and respond to their actions in a more personalized way."
+       },
+       
+       {
+        
+         "title":"How You Can Manage Cookies",
+         "content":"You can always delete the cookie file by following these instructions. Go to your browsing application, settings, history, delete browsing history, cookies and other files and then delete. Although, we recommend keeping it for better usability on all of our websites."
+       },
+
+       {
+         
+         "title":"How We Use The Collected Information",
+         "content":"We use the data collected to better serve our clients and partners and operate our business in a more customer-centric way. For instance, all the provided details about the projects are saved to help us identify which industries. Also, we tailor our website information architecture based on the information we gather from our visitors’ interaction to provide a better user experience and more accessibility.\\n* We can use the contact information you provided to keep you updated with the latest news that falls within the range of your interest and offer tailored content.\\n* We keep a record of all the communication between you and DesertByte in order to provide a better service in the future and a more personalized experience in the present time.\\n* We may use the information you provided us however, we will never use the information you provided for other purposes without your consent.\\n* During our website development and enhancement process, we go through the analytics records and insights collected to check on the most important parts of the website to our users and enhance the overall user experience. Help us better understand your interests and needs, and improve the Services"
+       },
+
+       {
+         
+         "title":"Information Security",
+         "content":"We do our best to keep your information stored in our database safe from unauthorized access or disclosure by:\\n* Restricting the access to this information to a limited number of our staff who are concerned with the project and in need for the access.\\n* DesertByte promises to commit to implementing all technical and organizational procedures required to keep its clients’ data of any service safe from unauthorized access, use, alteration or disclosure."
+       },
+
+       {
+        
+         "title":"Online Analytics",
+         "content":"In order to provide a better experience, we use third part web analytics services (e.g. Google analytics, Hubspot CRM) to collect and analyze the information related to our website visitors’ interactions including, without limitations, evaluating the usage of our services, noting the third websites referring to our website and analyzing usage trends. The information collected by the third part web analytics services are described in the cookies and similar technologies section. We may use analytics services with our email to collect information including, without limitations:\\n* Open rate.\\n* Opt-in rate\\n* Click through rates on content.\\nThese information allows us to measure the effectiveness of our marketing and communication efforts by understanding our clients preferences.",
+         "sub_content":"\\n* Open rate.\\n* Opt-in rate\\n* Click through rates on content.\\nThese information allows us to measure the effectiveness of our marketing and communication efforts by understanding our clients preferences."
+       },
+
+       {
+         
+         "title":"When this Policy Applies",
+         "content":"This policy applies to all of the services, tools, emails and all our communication method for all clients whom interacts with our team, contacts us, email us, visits our website or close a deal with us."
+       },
+    
+       {
+         
+         "title":"How long we keep your information",
+         "content":"DesertByte keeps information and data of clients for a period estimated to use these information for specific purposes. These information might be kept for a a lifetime by DesertByte for future communication and email marketing campaign addressed to clients. Our clients can unsubscribe at any time so we no longer can send email and the information shall be deleted by an earlier request from the client."
+       },
+
+       {
+         
+         "title":"Changes",
+         "content":"DesertByte Studio has the right at any time to review and improve the privacy policy and provide notification of any modifications in this section for you to periodically check it. We assume that your continued use of the service constitutes your acknowledgment of the modifications and your consent on the modified privacy policy. In case of material changes you shall be notified through the provided email address or by any means we perceive to be more appropriate. You are always welcome to contact us if you have any questions regarding the privacy policy or its modifications through\\n support@desertbyte.qa"
+       }
+    
+    ],
 
 
+
+    "sectionterm":[
+        {
+    "title": "General Terms & Conditions",
+    "content": [
+        "50% down payment should be paid before starting project.",
+        "Social media designs can be revised once only.",
+        "Duration to finish each design, it depends on the project.",
+        "The design will start once receiving the down payment.",
+        "Design team will work on the design and deliver after the agreed duration with a presentation to show the logo ideas.",
+        "Only upon customer request, the design team can share sketches and work ideas before the final presentation.",
+        "If the designs do not meet the client's expectations, the design team can do the required modifications and provide one more idea and deliver within one workweek.",
+        "If designs are made according to the client’s brief and explanations, and yet did not want to proceed with any of the provided brand ideas, the down payment will not be returned.",
+        "After finishing designs, and receiving the final payment, the original files will be sent to the client.",
+        "The company has the right to publish the final works of the designs on social media pages, company website and portfolio sites of the company."
+    ]},
+    {
+    "title": "Webdesign Terms & Conditions",
+    "content": [
+        "Duration to finish the website project is 4 weeks from the date of providing the content.",
+        "Adding extra language to a website design costs 800 QR."
+    ]}
+
+
+
+],
+"termcontion_gmail":"You may address all your terms and conditions inquires to our generic email through support@desertbyte.qa"
 
 }

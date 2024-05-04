@@ -96,3 +96,13 @@
        
     }
   }
+
+  .custome-contact{
+    margin-left: 7rem;
+  }
+
+  @media (max-width: 768px) {
+    .custome-contact {
+      margin-left: auto;
+    }
+  }

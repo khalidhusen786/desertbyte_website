@@ -1,0 +1,24 @@
+.privacy-header{
+    position: relative;
+    height: 60vh;
+    overflow: hidden; 
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.privacyText{
+    color: white;
+    font-weight: bold;
+  font-size: 5rem;
+}
+
+
+@media(max-width: 768px) {
+    
+    .heaidngText{
+        font-size: 5rem;
+    }
+}

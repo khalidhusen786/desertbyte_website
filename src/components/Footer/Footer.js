@@ -39,24 +39,42 @@ const Footer=()=>{
         <HashLink to="/home#contact" className="text-white" style={{ textDecoration: "none" }}>{t('navbar.contact')}</HashLink>
         </p>
       </div>
-      <div className="col-md-4 col-lg-3 col-xl-3 mx-auto mt-3 d-flex flex-column align-items-center justify-content-center">
+      <div className="col-md-2 col-lg-2 col-xl-2 mx-auto mt-3">
+        <h5 className="text-uppercase mb-4 font-weight-bold text-warning">{t('footer.user_aggrement')}</h5>
+        <p>
+        <Link to="/privacy-policy" className="text-white" style={{ textDecoration: "none" }} onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })} >
+        {t('footer.privacy_policy')}
+      </Link>
+        </p>
+        <p>
+        <Link to="/term-conditions" className="text-white" style={{ textDecoration: "none" }} onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}>
+        {t('footer.term_condition')}
+        </Link>
+        </p>
+      </div>
+      <div className="col-md-4 col-lg-3 col-xl-3 mx-auto mt-3">
         <h5 className="text-uppercase mb-4 font-weight-bold text-warning text-center">{t('footer.contact')}</h5>
-        <div className="d-flex align-items-center">
-        <div style={{ display: 'flex', alignItems: 'center',flexDirection:"column"}}>
-          <div style={{ display: 'flex', alignItems: 'center'}}>
-        <FontAwesomeIcon icon={faHome} className="mb-3" /><p className="mx-2">{t('footer.address')}</p></div>
+        <div className="d-flex align-items-center mb-3 ">
+            <div className="mr-3 align-self-center">
+                <FontAwesomeIcon icon={faHome} className="mb-3" />
+            </div>
+            <div className="">
+                <span className="">{t('footer.address')}</span>
+            </div>
+</div>
         <div style={{ display: 'flex', alignItems: 'center',marginRight:"1.6rem"}}>
-        <FontAwesomeIcon icon={faEnvelope} className="mb-3" /> <p className="mx-1">sales@desertbyte.qa<br/>support@desertbyte.qa</p></div>
+        <FontAwesomeIcon icon={faEnvelope} className="mb-3" /> <p className="mx-2">sales@desertbyte.qa,support@desertbyte.qa</p></div>
         <div style={{ display: 'flex', alignItems: 'center',marginRight:"4.2rem"}}>
         <FontAwesomeIcon icon={faPhone} className="mb-3" /> <p className="mx-2">+974 70165182</p>
         </div>
             
-        </div>
+
 
     </div>
 
 
-      </div>
+      {/* </div> */}
+      
       <hr className="mb-4" />
 
       <div className="row align-items-center">

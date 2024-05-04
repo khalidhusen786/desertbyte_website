@@ -93,18 +93,18 @@ const Contact=()=>{
               </div>
               </Fade>
             </div>
-            <div className="col-lg-12" style={{marginLeft:"7rem"}} >
+            <div className="col-lg-12 custome-contact" >
               <div className="card mt-4 border-0 mb-4 " style={{background:"none", boxShadow:"none"}}>
               <div className="row  ">
                   <div className="col-lg-4 col-md-4 ">
                   <Fade direction="up" triggerOnce={true} duration={1500}>
-                    <div className="card-body d-flex align-items-center c-detail pl-0">
+                    <div className="card-body d-flex align-items-center c-detail pl-0 ">
                       <div className="mr-3 align-self-center">
                         <img src="https://www.wrappixel.com/demos/ui-kit/wrapkit/assets/images/contact/icon1.png" alt="Address" style={{width:"40px", height:"40px"}} />
                       </div>
                       <div className="">
                         <h6 className="font-weight-medium">{t('contact.address')}</h6>
-                        <p className="" style={{marginLeft:"1rem"}}>{t('footer.address')}</p>
+                        <p className="">{t('footer.address')}</p>
                       </div>
                     </div>
                     </Fade>
@@ -118,7 +118,7 @@ const Contact=()=>{
                       <div className="">
                         <h6 className="font-weight-medium">{t('contact.phone')}</h6>
     
-                        <p className=""style={{marginLeft:"1rem"}}>+974 70165182
+                        <p className="" style={{marginLeft:"5px"}}>+974 70165182
                         </p>
                       </div>
                     </div>
@@ -132,7 +132,7 @@ const Contact=()=>{
                       </div>
                       <div className="">
                         <h6 className="font-weight-medium">{t('contact.emails')}</h6>
-                        <p className="" style={{marginLeft:"1rem"}}>
+                        <p className="">
                         sales@desertbyte.qa
                           <br /> support@desertbyte.qa
                         </p>
