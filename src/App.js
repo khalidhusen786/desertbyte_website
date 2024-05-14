@@ -1,6 +1,6 @@
 import React from "react";
 import "./App.css";
-import { BrowserRouter, Route, Routes } from "react-router-dom";
+import { HashRouter as Router, Route, Routes } from "react-router-dom"; // Import HashRouter instead of BrowserRouter
 import Home from "./components/Home/Home";
 import Footer from "./components/Footer/Footer";
 import WebsiteServiceDetails from "./components/ServicesDetails/WebsiteServiceDetails";
@@ -16,9 +16,8 @@ import TermCondition from "./components/TermCondition/TermCondition";
 function App() {
   return (
     <div className="App">
-     
-      <BrowserRouter>
-      <NavbarMain/>
+      <Router> {/* Use HashRouter instead of BrowserRouter */}
+        <NavbarMain/>
         <Routes>
           <Route index element={<Home />} />
           <Route path="/home" element={<Home />} />
@@ -31,9 +30,8 @@ function App() {
           <Route path="/term-conditions" element={<TermCondition/>}/>
           <Route path="*" element={<Page404NotFound />} /> 
         </Routes>
-<Footer/>
-      </BrowserRouter>
-   
+        <Footer/>
+      </Router>
     </div>
   );
 }
