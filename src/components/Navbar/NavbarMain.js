@@ -51,7 +51,7 @@ function NavbarMain() {
   return (
     <Navbar expand="lg" className={isScrolled ? 'navbar-scroll fixed-top' : 'bg-transparent navbar-transparent navbar-brand2 fixed-top'} expanded={isCollapsed}>
       <Container fluid className="align-items-start">
-        <Navbar.Brand href="#home" className="align-items-start">
+        <Navbar.Brand as={Link} to="/"  className="align-items-start">
           <img
             src={logo}
             className={isScrolled ? 'img-custom' : "d-inline-block align-top logo-img"}
