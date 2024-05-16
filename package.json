@@ -1,6 +1,7 @@
 {
   "name": "header",
   "version": "0.1.0",
+  "homepage": "https://desertbyte.qa",
   "private": true,
   "dependencies": {
     "@babel/core": "^7.24.5",
