@@ -1,6 +1,6 @@
 import React from "react";
 import "./App.css";
-import { BrowserRouter, Route, Routes } from "react-router-dom"; // Import HashRouter instead of BrowserRouter
+import { HashRouter, Route, Routes } from "react-router-dom"; // Import HashRouter instead of BrowserRouter
 import Home from "./components/Home/Home";
 import Footer from "./components/Footer/Footer";
 import WebsiteServiceDetails from "./components/ServicesDetails/WebsiteServiceDetails";
@@ -13,10 +13,11 @@ import Page404NotFound from "./components/404NotFound/Page404NotFound";
 import PrivacyPolicy from "./components/PrivacyPolicy/PrivacyPolicy";
 import TermCondition from "./components/TermCondition/TermCondition";
 
+
 function App() {
   return (
     <div className="App">
-      <BrowserRouter> {/* Use HashRouter instead of BrowserRouter */}
+      <HashRouter hashType='slash'> {/* Use HashRouter instead of BrowserRouter */}
         <NavbarMain/>
         <Routes>
           <Route index element={<Home />} />
@@ -31,7 +32,7 @@ function App() {
           <Route path="*" element={<Page404NotFound />} /> 
         </Routes>
         <Footer/>
-      </BrowserRouter>
+      </HashRouter>
     </div>
   );
 }
