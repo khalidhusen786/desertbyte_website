@@ -16,7 +16,7 @@ import TermCondition from "./components/TermCondition/TermCondition";
 function App() {
   return (
     <div className="App">
-      <BrowserRouter hashType="slash"> {/* Use HashRouter instead of BrowserRouter */}
+      <BrowserRouter> {/* Use HashRouter instead of BrowserRouter */}
         <NavbarMain/>
         <Routes>
           <Route index element={<Home />} />
